@@ -1,0 +1,1201 @@
+order_id,order_date,region,category,channel,status,amount,customer_id
+ORD-100001,2026-05-24,ЮФО,Книги,mobile,completed,4840,CUST-1070
+ORD-100002,2026-04-07,УФО,Электроника,web,completed,21144,CUST-1270
+ORD-100003,2026-05-10,СЗФО,Дом и быт,mobile,completed,7174,CUST-1374
+ORD-100004,2026-04-10,ЦФО,Дом и быт,mobile,completed,4566,CUST-1204
+ORD-100005,2026-04-19,УФО,Дом и быт,web,completed,7592,CUST-1575
+ORD-100006,2026-04-26,ЮФО,Книги,web,completed,4804,CUST-1544
+ORD-100007,2026-04-07,ПФО,Книги,retail,completed,1532,CUST-1592
+ORD-100008,2026-05-13,ЦФО,Дом и быт,mobile,completed,6350,CUST-1515
+ORD-100009,2026-05-24,УФО,Спорт,web,cancelled,4553,CUST-1310
+ORD-100010,2026-05-22,ЦФО,Дом и быт,retail,completed,7235,CUST-1444
+ORD-100011,2026-05-15,СФО,Одежда,retail,pending,4072,CUST-1136
+ORD-100012,2026-04-15,ЦФО,Электроника,retail,completed,13705,CUST-1372
+ORD-100013,2026-04-19,СФО,Дом и быт,web,pending,3579,CUST-1085
+ORD-100014,2026-06-27,ЦФО,Книги,retail,completed,2224,CUST-1409
+ORD-100015,2026-04-17,ПФО,Книги,retail,completed,1435,CUST-1078
+ORD-100016,2026-05-24,СФО,Дом и быт,web,completed,10164,CUST-1017
+ORD-100017,2026-04-09,ПФО,Книги,partner,completed,3128,CUST-1593
+ORD-100018,2026-04-26,УФО,Одежда,retail,cancelled,4471,CUST-1404
+ORD-100019,2026-04-25,ПФО,Одежда,web,pending,2964,CUST-1262
+ORD-100020,2026-05-15,СФО,Одежда,mobile,completed,1928,CUST-1160
+ORD-100021,2026-04-26,ПФО,Спорт,retail,completed,1483,CUST-1504
+ORD-100022,2026-04-08,ПФО,Одежда,web,completed,1837,CUST-1064
+ORD-100023,2026-05-26,ЮФО,Книги,mobile,cancelled,5063,CUST-1477
+ORD-100024,2026-04-22,ЦФО,Спорт,web,completed,4198,CUST-1514
+ORD-100025,2026-04-21,ЮФО,Электроника,web,pending,7416,CUST-1196
+ORD-100026,2026-04-19,ЦФО,Спорт,partner,completed,4296,CUST-1406
+ORD-100027,2026-05-26,УФО,Электроника,partner,completed,12469,CUST-1501
+ORD-100028,2026-06-19,СФО,Дом и быт,retail,pending,3692,CUST-1483
+ORD-100029,2026-05-22,ЮФО,Одежда,retail,completed,2243,CUST-1375
+ORD-100030,2026-06-24,ПФО,Электроника,partner,pending,21837,CUST-1506
+ORD-100031,2026-04-07,ЮФО,Электроника,retail,completed,13012,CUST-1463
+ORD-100032,2026-05-13,ЮФО,Спорт,retail,completed,2087,CUST-1179
+ORD-100033,2026-06-24,ПФО,Спорт,web,pending,5855,CUST-1086
+ORD-100034,2026-05-21,СЗФО,Электроника,mobile,completed,17721,CUST-1513
+ORD-100035,2026-06-20,ЮФО,Книги,mobile,pending,2982,CUST-1537
+ORD-100036,2026-04-18,ЮФО,Одежда,retail,completed,2811,CUST-1395
+ORD-100037,2026-04-15,УФО,Спорт,partner,pending,3464,CUST-1396
+ORD-100038,2026-06-05,ПФО,Дом и быт,mobile,cancelled,11410,CUST-1515
+ORD-100039,2026-04-26,СФО,Электроника,retail,completed,12687,CUST-1336
+ORD-100040,2026-06-15,СФО,Электроника,mobile,completed,8997,CUST-1458
+ORD-100041,2026-05-13,ПФО,Спорт,partner,pending,1229,CUST-1029
+ORD-100042,2026-04-05,СФО,Электроника,mobile,completed,13659,CUST-1341
+ORD-100043,2026-06-06,СЗФО,Электроника,mobile,completed,23730,CUST-1521
+ORD-100044,2026-04-17,УФО,Дом и быт,web,completed,4265,CUST-1362
+ORD-100045,2026-06-26,СФО,Спорт,web,completed,1663,CUST-1302
+ORD-100046,2026-04-02,СФО,Электроника,web,completed,7416,CUST-1477
+ORD-100047,2026-06-13,УФО,Одежда,partner,completed,1288,CUST-1284
+ORD-100048,2026-06-06,УФО,Спорт,retail,completed,1747,CUST-1190
+ORD-100049,2026-06-04,СЗФО,Спорт,mobile,pending,3202,CUST-1345
+ORD-100050,2026-04-13,ПФО,Спорт,retail,pending,2309,CUST-1028
+ORD-100051,2026-05-20,СФО,Одежда,retail,completed,3619,CUST-1511
+ORD-100052,2026-05-26,СФО,Электроника,mobile,completed,25113,CUST-1070
+ORD-100053,2026-04-23,ЦФО,Спорт,mobile,completed,3796,CUST-1352
+ORD-100054,2026-04-14,СЗФО,Электроника,mobile,cancelled,5319,CUST-1579
+ORD-100055,2026-04-13,ЦФО,Книги,partner,completed,2732,CUST-1455
+ORD-100056,2026-06-24,СЗФО,Дом и быт,partner,completed,11781,CUST-1102
+ORD-100057,2026-06-24,СЗФО,Электроника,web,pending,18548,CUST-1533
+ORD-100058,2026-04-14,ЮФО,Спорт,retail,completed,1530,CUST-1094
+ORD-100059,2026-06-11,ЮФО,Спорт,mobile,completed,6030,CUST-1284
+ORD-100060,2026-06-13,СФО,Дом и быт,partner,completed,4437,CUST-1008
+ORD-100061,2026-04-18,ЮФО,Электроника,retail,pending,8102,CUST-1545
+ORD-100062,2026-06-26,УФО,Дом и быт,mobile,completed,5285,CUST-1598
+ORD-100063,2026-05-25,ПФО,Спорт,mobile,completed,2435,CUST-1091
+ORD-100064,2026-06-13,ЦФО,Спорт,partner,pending,1520,CUST-1382
+ORD-100065,2026-05-24,УФО,Спорт,retail,completed,4421,CUST-1437
+ORD-100066,2026-06-20,ЮФО,Спорт,web,completed,3462,CUST-1308
+ORD-100067,2026-06-08,ЦФО,Книги,partner,cancelled,3362,CUST-1544
+ORD-100068,2026-04-04,УФО,Спорт,retail,completed,1463,CUST-1229
+ORD-100069,2026-05-01,СФО,Дом и быт,mobile,pending,10487,CUST-1491
+ORD-100070,2026-06-11,УФО,Электроника,retail,cancelled,9712,CUST-1089
+ORD-100071,2026-04-21,УФО,Дом и быт,retail,completed,2054,CUST-1069
+ORD-100072,2026-04-25,СФО,Электроника,retail,completed,15589,CUST-1451
+ORD-100073,2026-06-22,ЮФО,Электроника,partner,cancelled,23779,CUST-1363
+ORD-100074,2026-04-14,ПФО,Одежда,retail,completed,4385,CUST-1257
+ORD-100075,2026-05-28,ЦФО,Одежда,web,completed,4127,CUST-1481
+ORD-100076,2026-04-05,ЮФО,Одежда,mobile,completed,4457,CUST-1240
+ORD-100077,2026-05-24,ПФО,Электроника,web,completed,21425,CUST-1080
+ORD-100078,2026-04-22,ПФО,Одежда,retail,cancelled,4765,CUST-1526
+ORD-100079,2026-05-24,ПФО,Книги,web,cancelled,1614,CUST-1187
+ORD-100080,2026-06-20,ЮФО,Спорт,mobile,pending,6039,CUST-1372
+ORD-100081,2026-06-20,ЦФО,Одежда,web,completed,4555,CUST-1549
+ORD-100082,2026-05-04,СФО,Одежда,mobile,completed,4999,CUST-1540
+ORD-100083,2026-06-15,СЗФО,Одежда,mobile,completed,4081,CUST-1272
+ORD-100084,2026-06-15,СФО,Спорт,mobile,pending,4779,CUST-1006
+ORD-100085,2026-04-15,ПФО,Электроника,partner,cancelled,10349,CUST-1012
+ORD-100086,2026-05-23,ЮФО,Одежда,mobile,completed,3474,CUST-1487
+ORD-100087,2026-05-11,ЦФО,Дом и быт,mobile,cancelled,5962,CUST-1324
+ORD-100088,2026-05-24,ЮФО,Электроника,mobile,cancelled,16881,CUST-1462
+ORD-100089,2026-06-25,СЗФО,Спорт,web,completed,5384,CUST-1082
+ORD-100090,2026-05-21,УФО,Спорт,mobile,completed,4412,CUST-1125
+ORD-100091,2026-05-20,ЦФО,Одежда,partner,cancelled,4837,CUST-1521
+ORD-100092,2026-05-16,ЮФО,Книги,retail,completed,3990,CUST-1061
+ORD-100093,2026-05-18,ЦФО,Электроника,partner,cancelled,8805,CUST-1305
+ORD-100094,2026-06-15,УФО,Дом и быт,retail,completed,11366,CUST-1519
+ORD-100095,2026-06-01,УФО,Спорт,retail,completed,3049,CUST-1394
+ORD-100096,2026-05-15,УФО,Спорт,web,completed,2108,CUST-1589
+ORD-100097,2026-04-14,СФО,Одежда,partner,completed,4811,CUST-1469
+ORD-100098,2026-06-05,ПФО,Одежда,web,pending,1362,CUST-1370
+ORD-100099,2026-04-21,ПФО,Книги,partner,completed,1704,CUST-1334
+ORD-100100,2026-05-11,СЗФО,Книги,retail,completed,2897,CUST-1019
+ORD-100101,2026-05-24,ЦФО,Книги,retail,cancelled,4322,CUST-1019
+ORD-100102,2026-05-26,СФО,Дом и быт,mobile,cancelled,4361,CUST-1050
+ORD-100103,2026-05-17,ЦФО,Одежда,partner,pending,3426,CUST-1541
+ORD-100104,2026-04-17,ПФО,Электроника,web,cancelled,12946,CUST-1129
+ORD-100105,2026-05-04,УФО,Спорт,retail,completed,3808,CUST-1043
+ORD-100106,2026-05-06,ЦФО,Книги,mobile,completed,2249,CUST-1591
+ORD-100107,2026-06-28,СЗФО,Электроника,retail,completed,16315,CUST-1474
+ORD-100108,2026-06-21,СФО,Одежда,partner,completed,2122,CUST-1495
+ORD-100109,2026-04-02,ЦФО,Дом и быт,partner,cancelled,7531,CUST-1315
+ORD-100110,2026-06-20,ЦФО,Книги,web,cancelled,2769,CUST-1063
+ORD-100111,2026-04-22,ЮФО,Электроника,retail,pending,22496,CUST-1157
+ORD-100112,2026-06-25,ЮФО,Книги,mobile,cancelled,5621,CUST-1538
+ORD-100113,2026-06-08,ПФО,Дом и быт,partner,pending,2582,CUST-1422
+ORD-100114,2026-06-17,ПФО,Дом и быт,web,completed,6072,CUST-1571
+ORD-100115,2026-04-03,СЗФО,Книги,retail,completed,3658,CUST-1154
+ORD-100116,2026-05-26,СФО,Электроника,partner,completed,26749,CUST-1550
+ORD-100117,2026-04-10,СЗФО,Книги,web,completed,1533,CUST-1488
+ORD-100118,2026-05-13,ЦФО,Электроника,mobile,pending,17379,CUST-1057
+ORD-100119,2026-06-01,СЗФО,Книги,retail,cancelled,5688,CUST-1292
+ORD-100120,2026-04-12,ПФО,Электроника,retail,pending,18336,CUST-1021
+ORD-100121,2026-06-16,ПФО,Электроника,partner,completed,6356,CUST-1007
+ORD-100122,2026-05-08,ЦФО,Спорт,web,completed,4484,CUST-1525
+ORD-100123,2026-06-17,ЦФО,Книги,retail,completed,3774,CUST-1236
+ORD-100124,2026-06-11,ПФО,Спорт,web,completed,2681,CUST-1478
+ORD-100125,2026-06-14,СФО,Дом и быт,partner,pending,9805,CUST-1487
+ORD-100126,2026-06-23,ПФО,Электроника,retail,completed,27537,CUST-1182
+ORD-100127,2026-04-06,СФО,Одежда,retail,pending,1423,CUST-1258
+ORD-100128,2026-06-26,СЗФО,Книги,mobile,completed,4729,CUST-1260
+ORD-100129,2026-05-27,ПФО,Дом и быт,web,pending,8569,CUST-1135
+ORD-100130,2026-04-28,УФО,Одежда,retail,completed,3252,CUST-1524
+ORD-100131,2026-04-19,СЗФО,Дом и быт,retail,completed,9487,CUST-1599
+ORD-100132,2026-05-26,ЦФО,Одежда,partner,pending,2333,CUST-1530
+ORD-100133,2026-05-15,ЮФО,Одежда,retail,cancelled,3311,CUST-1419
+ORD-100134,2026-05-22,ПФО,Спорт,partner,completed,4990,CUST-1583
+ORD-100135,2026-05-27,СФО,Дом и быт,retail,completed,10322,CUST-1303
+ORD-100136,2026-04-02,СФО,Электроника,partner,cancelled,20626,CUST-1560
+ORD-100137,2026-05-07,УФО,Спорт,partner,completed,4078,CUST-1491
+ORD-100138,2026-04-28,СФО,Книги,retail,completed,4422,CUST-1502
+ORD-100139,2026-04-15,СЗФО,Книги,retail,completed,2747,CUST-1091
+ORD-100140,2026-06-19,ПФО,Спорт,mobile,completed,2538,CUST-1396
+ORD-100141,2026-05-27,СФО,Электроника,mobile,pending,25470,CUST-1154
+ORD-100142,2026-04-05,УФО,Электроника,partner,completed,10373,CUST-1352
+ORD-100143,2026-06-07,СФО,Дом и быт,partner,completed,4433,CUST-1423
+ORD-100144,2026-04-20,СФО,Книги,partner,completed,4479,CUST-1005
+ORD-100145,2026-05-03,ЮФО,Книги,mobile,completed,1539,CUST-1587
+ORD-100146,2026-05-14,СЗФО,Одежда,mobile,cancelled,5285,CUST-1315
+ORD-100147,2026-06-28,СФО,Одежда,web,cancelled,1748,CUST-1477
+ORD-100148,2026-04-03,УФО,Одежда,web,completed,4736,CUST-1486
+ORD-100149,2026-05-01,УФО,Одежда,web,cancelled,4963,CUST-1455
+ORD-100150,2026-05-10,УФО,Одежда,web,cancelled,3962,CUST-1352
+ORD-100151,2026-05-12,ЦФО,Электроника,mobile,completed,8025,CUST-1137
+ORD-100152,2026-04-22,ЮФО,Дом и быт,mobile,cancelled,8613,CUST-1156
+ORD-100153,2026-05-07,СФО,Спорт,web,cancelled,5256,CUST-1044
+ORD-100154,2026-06-11,СЗФО,Электроника,retail,completed,7291,CUST-1185
+ORD-100155,2026-05-20,ЮФО,Спорт,mobile,cancelled,3111,CUST-1296
+ORD-100156,2026-04-12,СФО,Электроника,partner,pending,13604,CUST-1303
+ORD-100157,2026-05-15,ПФО,Дом и быт,retail,completed,10697,CUST-1120
+ORD-100158,2026-05-07,УФО,Спорт,web,completed,1289,CUST-1267
+ORD-100159,2026-06-01,СЗФО,Спорт,web,completed,3082,CUST-1277
+ORD-100160,2026-05-25,УФО,Одежда,web,pending,4782,CUST-1308
+ORD-100161,2026-05-14,ПФО,Электроника,web,completed,9027,CUST-1166
+ORD-100162,2026-06-10,ПФО,Книги,retail,completed,4672,CUST-1418
+ORD-100163,2026-06-14,СФО,Спорт,mobile,pending,4399,CUST-1232
+ORD-100164,2026-06-28,СФО,Книги,mobile,completed,1574,CUST-1266
+ORD-100165,2026-06-05,СФО,Дом и быт,web,completed,8663,CUST-1270
+ORD-100166,2026-04-23,УФО,Книги,retail,cancelled,1346,CUST-1083
+ORD-100167,2026-04-17,УФО,Электроника,retail,cancelled,16348,CUST-1308
+ORD-100168,2026-06-07,ЦФО,Дом и быт,retail,cancelled,3063,CUST-1216
+ORD-100169,2026-05-12,ЮФО,Электроника,web,pending,10122,CUST-1268
+ORD-100170,2026-05-28,ЦФО,Дом и быт,retail,cancelled,2522,CUST-1049
+ORD-100171,2026-06-10,ПФО,Одежда,mobile,completed,1688,CUST-1528
+ORD-100172,2026-06-01,ПФО,Электроника,web,completed,9985,CUST-1544
+ORD-100173,2026-04-16,ЮФО,Одежда,partner,pending,3498,CUST-1153
+ORD-100174,2026-05-05,ПФО,Одежда,mobile,cancelled,2448,CUST-1122
+ORD-100175,2026-06-20,ЦФО,Дом и быт,mobile,cancelled,5776,CUST-1464
+ORD-100176,2026-05-16,УФО,Спорт,retail,completed,5419,CUST-1056
+ORD-100177,2026-05-23,СФО,Дом и быт,partner,cancelled,8677,CUST-1053
+ORD-100178,2026-06-23,СЗФО,Электроника,retail,pending,14461,CUST-1027
+ORD-100179,2026-06-24,СЗФО,Книги,mobile,completed,1692,CUST-1074
+ORD-100180,2026-06-23,СФО,Книги,partner,pending,3645,CUST-1034
+ORD-100181,2026-04-10,ЦФО,Электроника,mobile,pending,10463,CUST-1482
+ORD-100182,2026-04-18,ЦФО,Спорт,retail,completed,4149,CUST-1033
+ORD-100183,2026-05-22,ЮФО,Одежда,partner,completed,3835,CUST-1238
+ORD-100184,2026-04-20,СЗФО,Спорт,retail,pending,3656,CUST-1335
+ORD-100185,2026-06-13,ЮФО,Книги,partner,completed,4848,CUST-1337
+ORD-100186,2026-06-24,ЦФО,Электроника,retail,completed,24909,CUST-1144
+ORD-100187,2026-06-03,СЗФО,Спорт,mobile,completed,1431,CUST-1062
+ORD-100188,2026-06-04,ЮФО,Книги,web,completed,2971,CUST-1035
+ORD-100189,2026-04-18,ПФО,Спорт,partner,completed,2698,CUST-1056
+ORD-100190,2026-06-12,СЗФО,Спорт,partner,completed,5158,CUST-1241
+ORD-100191,2026-05-19,ПФО,Книги,retail,completed,4927,CUST-1102
+ORD-100192,2026-05-16,СФО,Электроника,partner,completed,5926,CUST-1086
+ORD-100193,2026-06-17,СФО,Книги,retail,pending,2327,CUST-1573
+ORD-100194,2026-04-24,УФО,Электроника,web,pending,6945,CUST-1409
+ORD-100195,2026-06-18,СФО,Электроника,web,completed,24304,CUST-1525
+ORD-100196,2026-05-04,УФО,Электроника,mobile,completed,12009,CUST-1233
+ORD-100197,2026-06-26,ЦФО,Дом и быт,web,completed,12396,CUST-1271
+ORD-100198,2026-06-18,СЗФО,Электроника,retail,completed,17604,CUST-1522
+ORD-100199,2026-06-21,УФО,Электроника,mobile,completed,11749,CUST-1144
+ORD-100200,2026-05-09,СЗФО,Одежда,retail,pending,5254,CUST-1289
+ORD-100201,2026-06-05,УФО,Спорт,retail,pending,3349,CUST-1568
+ORD-100202,2026-06-13,СЗФО,Электроника,partner,completed,15480,CUST-1390
+ORD-100203,2026-06-21,ПФО,Спорт,web,completed,1276,CUST-1003
+ORD-100204,2026-06-17,ЦФО,Электроника,retail,cancelled,17900,CUST-1456
+ORD-100205,2026-04-12,ЮФО,Книги,mobile,completed,2234,CUST-1468
+ORD-100206,2026-05-19,ПФО,Электроника,partner,pending,10057,CUST-1074
+ORD-100207,2026-04-27,УФО,Одежда,web,completed,1998,CUST-1148
+ORD-100208,2026-04-02,ПФО,Дом и быт,web,cancelled,4621,CUST-1454
+ORD-100209,2026-05-17,ЮФО,Одежда,partner,cancelled,2308,CUST-1187
+ORD-100210,2026-06-24,ЦФО,Книги,mobile,pending,5980,CUST-1190
+ORD-100211,2026-04-19,ПФО,Спорт,retail,cancelled,1499,CUST-1426
+ORD-100212,2026-06-24,СЗФО,Дом и быт,retail,completed,7143,CUST-1120
+ORD-100213,2026-05-05,СЗФО,Дом и быт,web,pending,4785,CUST-1384
+ORD-100214,2026-05-16,ЦФО,Книги,partner,pending,2408,CUST-1208
+ORD-100215,2026-05-13,УФО,Книги,web,cancelled,4182,CUST-1373
+ORD-100216,2026-06-27,СЗФО,Электроника,mobile,completed,15947,CUST-1182
+ORD-100217,2026-05-08,ЦФО,Одежда,web,completed,2143,CUST-1017
+ORD-100218,2026-04-28,ЮФО,Спорт,retail,completed,3278,CUST-1256
+ORD-100219,2026-06-01,СЗФО,Спорт,partner,completed,2677,CUST-1505
+ORD-100220,2026-06-01,ЮФО,Спорт,web,completed,1465,CUST-1174
+ORD-100221,2026-06-02,СФО,Спорт,mobile,cancelled,4753,CUST-1089
+ORD-100222,2026-06-20,УФО,Спорт,partner,completed,3428,CUST-1069
+ORD-100223,2026-04-10,СФО,Одежда,mobile,completed,3081,CUST-1555
+ORD-100224,2026-06-10,ПФО,Спорт,mobile,completed,1448,CUST-1529
+ORD-100225,2026-04-10,ЦФО,Книги,partner,completed,1810,CUST-1419
+ORD-100226,2026-06-07,СФО,Дом и быт,mobile,completed,9354,CUST-1430
+ORD-100227,2026-04-24,ЦФО,Книги,retail,pending,3350,CUST-1355
+ORD-100228,2026-04-11,ЮФО,Электроника,web,cancelled,20913,CUST-1542
+ORD-100229,2026-04-28,СФО,Дом и быт,retail,pending,5831,CUST-1020
+ORD-100230,2026-05-04,УФО,Спорт,web,pending,1452,CUST-1588
+ORD-100231,2026-06-07,ЮФО,Книги,web,completed,2182,CUST-1258
+ORD-100232,2026-05-25,ЦФО,Одежда,partner,pending,4858,CUST-1475
+ORD-100233,2026-04-14,СФО,Электроника,mobile,cancelled,14555,CUST-1205
+ORD-100234,2026-04-21,УФО,Одежда,mobile,pending,2862,CUST-1060
+ORD-100235,2026-05-03,СФО,Одежда,web,pending,3853,CUST-1039
+ORD-100236,2026-06-16,СЗФО,Спорт,web,pending,4949,CUST-1276
+ORD-100237,2026-06-12,УФО,Одежда,retail,completed,2210,CUST-1080
+ORD-100238,2026-05-20,ПФО,Спорт,retail,pending,4246,CUST-1146
+ORD-100239,2026-05-06,СЗФО,Дом и быт,retail,cancelled,10645,CUST-1328
+ORD-100240,2026-06-20,СЗФО,Электроника,partner,completed,8966,CUST-1145
+ORD-100241,2026-06-26,СФО,Дом и быт,mobile,completed,11593,CUST-1491
+ORD-100242,2026-06-27,СЗФО,Дом и быт,retail,completed,4149,CUST-1438
+ORD-100243,2026-05-07,ЮФО,Книги,retail,completed,3581,CUST-1278
+ORD-100244,2026-04-05,ПФО,Электроника,partner,cancelled,17568,CUST-1591
+ORD-100245,2026-05-25,УФО,Электроника,partner,completed,13497,CUST-1022
+ORD-100246,2026-06-14,ПФО,Дом и быт,retail,pending,9787,CUST-1463
+ORD-100247,2026-05-23,ПФО,Спорт,retail,cancelled,1373,CUST-1486
+ORD-100248,2026-05-17,СЗФО,Дом и быт,mobile,completed,10368,CUST-1311
+ORD-100249,2026-05-26,СЗФО,Дом и быт,mobile,completed,5614,CUST-1150
+ORD-100250,2026-05-24,ЦФО,Электроника,web,completed,15310,CUST-1077
+ORD-100251,2026-04-23,СЗФО,Одежда,partner,completed,4502,CUST-1236
+ORD-100252,2026-04-12,ЮФО,Электроника,retail,completed,16892,CUST-1415
+ORD-100253,2026-05-04,УФО,Одежда,mobile,completed,5233,CUST-1026
+ORD-100254,2026-04-10,ПФО,Спорт,web,completed,3524,CUST-1449
+ORD-100255,2026-04-07,ЦФО,Книги,retail,completed,2769,CUST-1500
+ORD-100256,2026-04-22,СЗФО,Электроника,retail,pending,6422,CUST-1544
+ORD-100257,2026-04-07,УФО,Книги,web,pending,3259,CUST-1075
+ORD-100258,2026-05-26,СЗФО,Спорт,web,pending,1478,CUST-1563
+ORD-100259,2026-04-06,УФО,Электроника,web,completed,12047,CUST-1320
+ORD-100260,2026-06-27,ЦФО,Книги,retail,cancelled,3233,CUST-1096
+ORD-100261,2026-05-11,ЦФО,Книги,partner,completed,4531,CUST-1011
+ORD-100262,2026-05-03,СФО,Спорт,retail,completed,5121,CUST-1359
+ORD-100263,2026-06-24,ЮФО,Дом и быт,retail,completed,5436,CUST-1519
+ORD-100264,2026-04-11,ПФО,Спорт,mobile,completed,3052,CUST-1384
+ORD-100265,2026-06-02,ЮФО,Одежда,retail,completed,2966,CUST-1233
+ORD-100266,2026-04-07,ЮФО,Спорт,partner,cancelled,3112,CUST-1155
+ORD-100267,2026-06-13,УФО,Одежда,retail,cancelled,2362,CUST-1153
+ORD-100268,2026-05-01,ЮФО,Одежда,web,completed,5241,CUST-1026
+ORD-100269,2026-04-07,ЮФО,Спорт,web,completed,2826,CUST-1086
+ORD-100270,2026-06-21,УФО,Электроника,retail,pending,12092,CUST-1199
+ORD-100271,2026-05-20,ЦФО,Спорт,retail,pending,5233,CUST-1237
+ORD-100272,2026-04-27,ЮФО,Одежда,mobile,completed,3511,CUST-1053
+ORD-100273,2026-05-12,ЦФО,Дом и быт,partner,completed,2829,CUST-1106
+ORD-100274,2026-04-09,УФО,Книги,mobile,completed,1934,CUST-1573
+ORD-100275,2026-04-11,УФО,Книги,partner,completed,2243,CUST-1354
+ORD-100276,2026-04-16,СФО,Книги,partner,cancelled,3562,CUST-1387
+ORD-100277,2026-04-14,ЮФО,Спорт,web,completed,3279,CUST-1440
+ORD-100278,2026-04-02,ЦФО,Дом и быт,partner,cancelled,6981,CUST-1160
+ORD-100279,2026-05-22,СЗФО,Дом и быт,mobile,completed,2811,CUST-1050
+ORD-100280,2026-05-18,ЮФО,Книги,retail,completed,1166,CUST-1547
+ORD-100281,2026-04-28,ЮФО,Спорт,web,completed,4962,CUST-1395
+ORD-100282,2026-05-28,ЮФО,Дом и быт,web,completed,4767,CUST-1351
+ORD-100283,2026-06-19,ЮФО,Книги,retail,completed,3019,CUST-1320
+ORD-100284,2026-05-06,СЗФО,Одежда,partner,completed,2651,CUST-1015
+ORD-100285,2026-04-04,СФО,Электроника,partner,completed,15293,CUST-1381
+ORD-100286,2026-04-27,СФО,Книги,web,completed,3103,CUST-1108
+ORD-100287,2026-04-06,ЦФО,Книги,retail,completed,1863,CUST-1374
+ORD-100288,2026-05-16,ЦФО,Одежда,mobile,completed,3108,CUST-1088
+ORD-100289,2026-06-25,СЗФО,Дом и быт,web,cancelled,5039,CUST-1382
+ORD-100290,2026-04-09,СЗФО,Одежда,partner,cancelled,4604,CUST-1492
+ORD-100291,2026-04-26,УФО,Дом и быт,retail,cancelled,3852,CUST-1386
+ORD-100292,2026-05-04,УФО,Дом и быт,retail,pending,7164,CUST-1310
+ORD-100293,2026-05-05,ЦФО,Одежда,web,completed,3813,CUST-1264
+ORD-100294,2026-05-28,ЦФО,Спорт,partner,pending,3069,CUST-1509
+ORD-100295,2026-05-18,ЦФО,Книги,partner,completed,1240,CUST-1554
+ORD-100296,2026-04-23,ЦФО,Дом и быт,mobile,completed,6367,CUST-1256
+ORD-100297,2026-06-10,СФО,Книги,mobile,completed,3137,CUST-1194
+ORD-100298,2026-06-09,ЦФО,Спорт,mobile,completed,3998,CUST-1266
+ORD-100299,2026-05-26,ПФО,Одежда,partner,completed,2773,CUST-1043
+ORD-100300,2026-05-03,ЦФО,Дом и быт,mobile,completed,8670,CUST-1235
+ORD-100301,2026-04-13,ЮФО,Электроника,web,pending,11274,CUST-1091
+ORD-100302,2026-05-26,ЦФО,Одежда,web,cancelled,2644,CUST-1348
+ORD-100303,2026-06-24,ПФО,Одежда,retail,completed,3307,CUST-1537
+ORD-100304,2026-06-08,ЮФО,Спорт,mobile,completed,1832,CUST-1384
+ORD-100305,2026-06-20,ЦФО,Дом и быт,partner,pending,6811,CUST-1549
+ORD-100306,2026-05-19,СФО,Электроника,partner,pending,5731,CUST-1549
+ORD-100307,2026-05-05,ЮФО,Дом и быт,mobile,completed,6260,CUST-1083
+ORD-100308,2026-04-14,СФО,Одежда,retail,cancelled,1997,CUST-1207
+ORD-100309,2026-05-01,СФО,Книги,partner,cancelled,4195,CUST-1057
+ORD-100310,2026-06-12,ЦФО,Одежда,partner,cancelled,6026,CUST-1513
+ORD-100311,2026-05-21,ЮФО,Дом и быт,mobile,completed,9496,CUST-1137
+ORD-100312,2026-04-18,ЦФО,Одежда,mobile,completed,3011,CUST-1242
+ORD-100313,2026-05-07,УФО,Книги,web,completed,4388,CUST-1298
+ORD-100314,2026-06-20,ПФО,Одежда,partner,completed,5644,CUST-1598
+ORD-100315,2026-04-27,ЦФО,Книги,retail,pending,1866,CUST-1290
+ORD-100316,2026-05-01,ПФО,Электроника,retail,completed,20613,CUST-1220
+ORD-100317,2026-05-24,ЦФО,Книги,partner,pending,2535,CUST-1284
+ORD-100318,2026-05-22,ЦФО,Электроника,mobile,cancelled,10733,CUST-1295
+ORD-100319,2026-06-08,СЗФО,Спорт,partner,pending,5440,CUST-1328
+ORD-100320,2026-04-20,ЮФО,Электроника,retail,completed,6841,CUST-1307
+ORD-100321,2026-04-10,УФО,Книги,web,completed,4345,CUST-1428
+ORD-100322,2026-04-23,СЗФО,Книги,mobile,completed,1884,CUST-1550
+ORD-100323,2026-04-14,ЦФО,Дом и быт,partner,completed,7836,CUST-1021
+ORD-100324,2026-05-09,СЗФО,Дом и быт,retail,completed,3528,CUST-1224
+ORD-100325,2026-04-03,СЗФО,Дом и быт,partner,pending,8832,CUST-1044
+ORD-100326,2026-06-06,ПФО,Книги,partner,completed,2628,CUST-1412
+ORD-100327,2026-06-13,ЦФО,Одежда,retail,completed,3426,CUST-1570
+ORD-100328,2026-05-05,СФО,Книги,mobile,completed,2425,CUST-1045
+ORD-100329,2026-04-27,ПФО,Электроника,partner,pending,13846,CUST-1203
+ORD-100330,2026-05-19,СЗФО,Дом и быт,web,cancelled,4867,CUST-1188
+ORD-100331,2026-05-03,СЗФО,Электроника,web,completed,26681,CUST-1565
+ORD-100332,2026-06-25,ПФО,Дом и быт,retail,completed,10779,CUST-1420
+ORD-100333,2026-04-19,ЮФО,Дом и быт,partner,completed,3639,CUST-1287
+ORD-100334,2026-05-01,ЮФО,Одежда,retail,completed,3197,CUST-1582
+ORD-100335,2026-05-24,ПФО,Книги,mobile,completed,4939,CUST-1250
+ORD-100336,2026-05-02,СФО,Книги,partner,cancelled,3964,CUST-1581
+ORD-100337,2026-04-25,ПФО,Книги,web,cancelled,2449,CUST-1296
+ORD-100338,2026-04-27,СЗФО,Дом и быт,web,completed,4936,CUST-1045
+ORD-100339,2026-04-17,СЗФО,Книги,mobile,pending,1201,CUST-1360
+ORD-100340,2026-05-15,УФО,Спорт,partner,pending,3478,CUST-1080
+ORD-100341,2026-06-20,СФО,Электроника,partner,completed,27962,CUST-1140
+ORD-100342,2026-04-04,ПФО,Книги,retail,pending,2021,CUST-1445
+ORD-100343,2026-04-23,ПФО,Дом и быт,partner,cancelled,4393,CUST-1489
+ORD-100344,2026-06-01,СФО,Книги,retail,completed,1983,CUST-1087
+ORD-100345,2026-05-18,ПФО,Книги,retail,completed,5356,CUST-1311
+ORD-100346,2026-05-16,ЮФО,Спорт,web,completed,4769,CUST-1500
+ORD-100347,2026-05-05,ЮФО,Одежда,partner,completed,3420,CUST-1371
+ORD-100348,2026-04-04,СФО,Спорт,partner,cancelled,3767,CUST-1106
+ORD-100349,2026-06-18,ЮФО,Спорт,mobile,completed,4072,CUST-1479
+ORD-100350,2026-04-13,ЮФО,Электроника,partner,cancelled,7787,CUST-1289
+ORD-100351,2026-04-23,СФО,Книги,retail,pending,4171,CUST-1109
+ORD-100352,2026-04-16,СЗФО,Электроника,mobile,cancelled,17438,CUST-1261
+ORD-100353,2026-05-13,СЗФО,Дом и быт,web,completed,7039,CUST-1050
+ORD-100354,2026-04-24,ЮФО,Электроника,partner,cancelled,13850,CUST-1000
+ORD-100355,2026-06-18,ПФО,Одежда,mobile,completed,6134,CUST-1088
+ORD-100356,2026-04-09,ЦФО,Одежда,partner,pending,4471,CUST-1541
+ORD-100357,2026-04-25,ПФО,Книги,web,completed,1554,CUST-1033
+ORD-100358,2026-06-17,СЗФО,Дом и быт,mobile,completed,7255,CUST-1073
+ORD-100359,2026-04-13,УФО,Дом и быт,web,completed,3813,CUST-1115
+ORD-100360,2026-06-10,ПФО,Электроника,web,completed,13544,CUST-1438
+ORD-100361,2026-05-18,СЗФО,Дом и быт,mobile,completed,8192,CUST-1172
+ORD-100362,2026-06-05,СЗФО,Одежда,retail,cancelled,4530,CUST-1103
+ORD-100363,2026-04-05,УФО,Одежда,web,cancelled,3366,CUST-1453
+ORD-100364,2026-06-01,УФО,Электроника,mobile,cancelled,25330,CUST-1039
+ORD-100365,2026-06-22,СЗФО,Одежда,retail,cancelled,1802,CUST-1502
+ORD-100366,2026-05-12,ЦФО,Электроника,partner,cancelled,7624,CUST-1227
+ORD-100367,2026-04-27,СЗФО,Спорт,web,completed,2855,CUST-1253
+ORD-100368,2026-05-15,СФО,Электроника,web,pending,21069,CUST-1321
+ORD-100369,2026-04-28,СЗФО,Электроника,retail,completed,13655,CUST-1139
+ORD-100370,2026-04-02,ЮФО,Книги,partner,completed,1803,CUST-1450
+ORD-100371,2026-04-19,ЮФО,Спорт,mobile,pending,1130,CUST-1055
+ORD-100372,2026-04-09,ЮФО,Электроника,retail,completed,12699,CUST-1349
+ORD-100373,2026-04-04,ЦФО,Электроника,web,cancelled,20296,CUST-1552
+ORD-100374,2026-04-20,СЗФО,Электроника,partner,completed,9796,CUST-1033
+ORD-100375,2026-05-04,ПФО,Одежда,retail,completed,1783,CUST-1376
+ORD-100376,2026-04-17,ЦФО,Книги,partner,completed,4935,CUST-1379
+ORD-100377,2026-04-18,ПФО,Дом и быт,web,completed,8359,CUST-1351
+ORD-100378,2026-06-21,СЗФО,Одежда,partner,completed,5571,CUST-1064
+ORD-100379,2026-05-05,ЦФО,Дом и быт,retail,completed,6866,CUST-1376
+ORD-100380,2026-06-17,ЦФО,Спорт,web,completed,2310,CUST-1546
+ORD-100381,2026-05-28,ЮФО,Дом и быт,retail,cancelled,7170,CUST-1461
+ORD-100382,2026-05-03,СФО,Книги,mobile,completed,2766,CUST-1152
+ORD-100383,2026-05-13,УФО,Спорт,partner,cancelled,4378,CUST-1534
+ORD-100384,2026-06-09,СЗФО,Книги,web,completed,4302,CUST-1123
+ORD-100385,2026-05-02,ЦФО,Одежда,web,pending,3673,CUST-1349
+ORD-100386,2026-04-06,СФО,Одежда,partner,completed,3337,CUST-1557
+ORD-100387,2026-05-21,ПФО,Книги,mobile,completed,5462,CUST-1539
+ORD-100388,2026-04-15,СЗФО,Электроника,retail,completed,13304,CUST-1246
+ORD-100389,2026-04-10,СЗФО,Электроника,partner,cancelled,18054,CUST-1091
+ORD-100390,2026-06-17,СЗФО,Дом и быт,retail,completed,5540,CUST-1462
+ORD-100391,2026-04-10,ПФО,Дом и быт,retail,completed,4589,CUST-1418
+ORD-100392,2026-05-27,УФО,Электроника,partner,cancelled,17640,CUST-1178
+ORD-100393,2026-05-20,СФО,Электроника,partner,completed,6791,CUST-1210
+ORD-100394,2026-05-04,СФО,Книги,retail,completed,4815,CUST-1311
+ORD-100395,2026-04-03,ЦФО,Одежда,web,pending,4844,CUST-1433
+ORD-100396,2026-04-15,УФО,Одежда,retail,completed,3324,CUST-1198
+ORD-100397,2026-04-17,ПФО,Книги,mobile,completed,3380,CUST-1408
+ORD-100398,2026-05-03,УФО,Книги,mobile,cancelled,4226,CUST-1026
+ORD-100399,2026-05-13,ЮФО,Одежда,partner,completed,2323,CUST-1009
+ORD-100400,2026-05-16,УФО,Одежда,retail,completed,4495,CUST-1071
+ORD-100401,2026-06-19,УФО,Одежда,web,completed,4759,CUST-1098
+ORD-100402,2026-05-13,СФО,Книги,retail,completed,2384,CUST-1191
+ORD-100403,2026-04-13,СФО,Спорт,mobile,completed,1952,CUST-1427
+ORD-100404,2026-06-24,УФО,Спорт,partner,completed,4284,CUST-1008
+ORD-100405,2026-05-11,ЦФО,Электроника,partner,cancelled,14546,CUST-1103
+ORD-100406,2026-04-24,ПФО,Одежда,retail,completed,1581,CUST-1251
+ORD-100407,2026-06-03,СФО,Электроника,web,cancelled,14289,CUST-1487
+ORD-100408,2026-05-10,СЗФО,Одежда,partner,pending,2261,CUST-1446
+ORD-100409,2026-05-04,СЗФО,Одежда,web,completed,1485,CUST-1309
+ORD-100410,2026-04-27,УФО,Спорт,retail,pending,2528,CUST-1572
+ORD-100411,2026-04-12,ЦФО,Одежда,partner,cancelled,1333,CUST-1017
+ORD-100412,2026-04-26,УФО,Дом и быт,retail,completed,7329,CUST-1159
+ORD-100413,2026-04-21,ЦФО,Спорт,partner,completed,1954,CUST-1200
+ORD-100414,2026-06-18,ПФО,Спорт,partner,completed,1721,CUST-1405
+ORD-100415,2026-06-06,СЗФО,Дом и быт,partner,completed,4471,CUST-1382
+ORD-100416,2026-04-19,ЮФО,Электроника,mobile,completed,18236,CUST-1295
+ORD-100417,2026-04-02,СЗФО,Электроника,retail,completed,20069,CUST-1096
+ORD-100418,2026-04-02,ЮФО,Одежда,web,completed,1540,CUST-1584
+ORD-100419,2026-04-20,СЗФО,Одежда,partner,completed,2557,CUST-1337
+ORD-100420,2026-05-20,ЦФО,Электроника,partner,pending,24178,CUST-1509
+ORD-100421,2026-04-02,СФО,Электроника,partner,pending,7274,CUST-1537
+ORD-100422,2026-06-07,СЗФО,Спорт,retail,completed,5094,CUST-1088
+ORD-100423,2026-06-01,ПФО,Спорт,partner,cancelled,1331,CUST-1185
+ORD-100424,2026-04-20,СЗФО,Спорт,retail,pending,1060,CUST-1513
+ORD-100425,2026-04-25,ПФО,Электроника,retail,completed,22696,CUST-1299
+ORD-100426,2026-04-27,СЗФО,Одежда,retail,cancelled,1440,CUST-1022
+ORD-100427,2026-06-05,СФО,Дом и быт,mobile,pending,5129,CUST-1043
+ORD-100428,2026-04-03,СЗФО,Книги,mobile,completed,3909,CUST-1030
+ORD-100429,2026-06-02,СФО,Электроника,partner,completed,8065,CUST-1008
+ORD-100430,2026-06-04,СФО,Книги,mobile,cancelled,3812,CUST-1158
+ORD-100431,2026-06-24,ЦФО,Дом и быт,partner,completed,2855,CUST-1574
+ORD-100432,2026-04-13,ЮФО,Электроника,web,completed,12429,CUST-1237
+ORD-100433,2026-05-11,СЗФО,Дом и быт,web,completed,7477,CUST-1418
+ORD-100434,2026-05-24,ЮФО,Спорт,retail,cancelled,3964,CUST-1576
+ORD-100435,2026-06-23,СФО,Книги,partner,cancelled,6100,CUST-1323
+ORD-100436,2026-05-17,ПФО,Электроника,mobile,pending,15359,CUST-1125
+ORD-100437,2026-05-27,СЗФО,Одежда,retail,pending,4181,CUST-1571
+ORD-100438,2026-06-01,ЦФО,Одежда,retail,completed,5168,CUST-1460
+ORD-100439,2026-06-04,СЗФО,Спорт,retail,pending,2462,CUST-1162
+ORD-100440,2026-04-25,УФО,Одежда,partner,completed,2690,CUST-1180
+ORD-100441,2026-06-19,ЮФО,Спорт,retail,pending,1858,CUST-1568
+ORD-100442,2026-04-01,СЗФО,Книги,retail,completed,4396,CUST-1370
+ORD-100443,2026-04-04,СЗФО,Книги,retail,completed,2374,CUST-1412
+ORD-100444,2026-04-14,СФО,Электроника,partner,cancelled,6920,CUST-1551
+ORD-100445,2026-05-26,ЦФО,Книги,mobile,completed,3797,CUST-1077
+ORD-100446,2026-04-22,ПФО,Электроника,web,pending,13043,CUST-1199
+ORD-100447,2026-04-28,УФО,Спорт,web,cancelled,1789,CUST-1458
+ORD-100448,2026-06-13,СЗФО,Электроника,mobile,cancelled,20837,CUST-1205
+ORD-100449,2026-06-01,СЗФО,Спорт,partner,cancelled,2445,CUST-1268
+ORD-100450,2026-06-06,ЮФО,Книги,retail,completed,1659,CUST-1403
+ORD-100451,2026-04-11,УФО,Книги,mobile,completed,3454,CUST-1394
+ORD-100452,2026-04-23,СФО,Дом и быт,web,pending,9746,CUST-1449
+ORD-100453,2026-04-27,СФО,Дом и быт,web,completed,6207,CUST-1005
+ORD-100454,2026-05-12,ПФО,Электроника,retail,completed,21226,CUST-1403
+ORD-100455,2026-06-20,ЦФО,Спорт,web,completed,3247,CUST-1572
+ORD-100456,2026-04-20,СФО,Электроника,mobile,cancelled,5154,CUST-1526
+ORD-100457,2026-04-16,СФО,Дом и быт,mobile,completed,7414,CUST-1201
+ORD-100458,2026-06-01,ЦФО,Спорт,retail,cancelled,5910,CUST-1207
+ORD-100459,2026-06-15,ЦФО,Электроника,retail,cancelled,9180,CUST-1309
+ORD-100460,2026-06-21,СЗФО,Книги,mobile,completed,2893,CUST-1351
+ORD-100461,2026-04-07,СЗФО,Дом и быт,retail,completed,9757,CUST-1024
+ORD-100462,2026-05-05,СФО,Одежда,partner,cancelled,3525,CUST-1460
+ORD-100463,2026-06-18,СЗФО,Электроника,mobile,completed,9956,CUST-1446
+ORD-100464,2026-05-02,СЗФО,Одежда,partner,pending,1524,CUST-1442
+ORD-100465,2026-05-21,СФО,Одежда,retail,completed,2592,CUST-1042
+ORD-100466,2026-05-28,ПФО,Электроника,web,cancelled,7401,CUST-1155
+ORD-100467,2026-06-11,ЮФО,Электроника,web,cancelled,20005,CUST-1401
+ORD-100468,2026-05-06,ЦФО,Дом и быт,retail,completed,5064,CUST-1305
+ORD-100469,2026-04-16,ПФО,Спорт,partner,completed,2067,CUST-1574
+ORD-100470,2026-04-01,ПФО,Книги,retail,completed,3716,CUST-1280
+ORD-100471,2026-06-01,ЮФО,Дом и быт,retail,completed,6680,CUST-1355
+ORD-100472,2026-06-24,СЗФО,Спорт,web,pending,3421,CUST-1444
+ORD-100473,2026-05-14,СФО,Одежда,web,cancelled,5019,CUST-1138
+ORD-100474,2026-04-23,СЗФО,Дом и быт,retail,pending,3939,CUST-1566
+ORD-100475,2026-05-13,УФО,Дом и быт,web,completed,9099,CUST-1494
+ORD-100476,2026-04-07,УФО,Книги,partner,cancelled,2326,CUST-1138
+ORD-100477,2026-06-17,УФО,Дом и быт,retail,completed,9875,CUST-1582
+ORD-100478,2026-06-26,УФО,Книги,web,completed,1765,CUST-1547
+ORD-100479,2026-06-02,УФО,Одежда,mobile,completed,3636,CUST-1229
+ORD-100480,2026-05-21,ЮФО,Электроника,web,completed,23090,CUST-1397
+ORD-100481,2026-04-25,УФО,Электроника,retail,completed,16343,CUST-1519
+ORD-100482,2026-06-03,ЮФО,Книги,partner,completed,4925,CUST-1296
+ORD-100483,2026-04-06,СЗФО,Дом и быт,web,completed,3421,CUST-1544
+ORD-100484,2026-06-26,СЗФО,Одежда,partner,pending,5395,CUST-1555
+ORD-100485,2026-06-20,ЮФО,Одежда,web,cancelled,5539,CUST-1557
+ORD-100486,2026-06-03,СФО,Книги,partner,completed,4793,CUST-1167
+ORD-100487,2026-06-20,ПФО,Электроника,partner,completed,26817,CUST-1140
+ORD-100488,2026-06-14,СЗФО,Книги,partner,cancelled,3114,CUST-1369
+ORD-100489,2026-06-13,ЦФО,Книги,retail,completed,1874,CUST-1496
+ORD-100490,2026-04-17,СФО,Одежда,retail,completed,1528,CUST-1458
+ORD-100491,2026-06-24,СЗФО,Спорт,partner,completed,5407,CUST-1003
+ORD-100492,2026-05-27,СЗФО,Одежда,web,cancelled,4838,CUST-1039
+ORD-100493,2026-05-11,СФО,Одежда,web,completed,2754,CUST-1041
+ORD-100494,2026-04-19,ЦФО,Спорт,retail,pending,2372,CUST-1528
+ORD-100495,2026-06-12,УФО,Дом и быт,retail,completed,2554,CUST-1314
+ORD-100496,2026-05-06,УФО,Одежда,retail,completed,3965,CUST-1204
+ORD-100497,2026-05-21,УФО,Электроника,mobile,completed,19791,CUST-1314
+ORD-100498,2026-05-05,СЗФО,Одежда,mobile,cancelled,2481,CUST-1491
+ORD-100499,2026-05-02,УФО,Дом и быт,web,completed,10904,CUST-1484
+ORD-100500,2026-06-08,ПФО,Электроника,web,cancelled,13200,CUST-1373
+ORD-100501,2026-06-18,УФО,Электроника,retail,cancelled,23151,CUST-1109
+ORD-100502,2026-04-05,ЮФО,Спорт,partner,completed,4316,CUST-1275
+ORD-100503,2026-04-06,УФО,Дом и быт,retail,completed,4564,CUST-1410
+ORD-100504,2026-05-22,УФО,Дом и быт,web,pending,7502,CUST-1589
+ORD-100505,2026-05-11,ЦФО,Спорт,partner,pending,3761,CUST-1006
+ORD-100506,2026-06-08,ЦФО,Дом и быт,web,pending,6278,CUST-1343
+ORD-100507,2026-05-12,ПФО,Дом и быт,retail,completed,10897,CUST-1334
+ORD-100508,2026-06-23,ЮФО,Дом и быт,web,completed,8489,CUST-1398
+ORD-100509,2026-04-03,УФО,Дом и быт,mobile,completed,4865,CUST-1148
+ORD-100510,2026-05-06,ЮФО,Одежда,web,completed,2260,CUST-1224
+ORD-100511,2026-04-24,ЮФО,Электроника,web,completed,7652,CUST-1103
+ORD-100512,2026-06-14,СЗФО,Книги,partner,cancelled,3085,CUST-1097
+ORD-100513,2026-04-13,СФО,Одежда,mobile,completed,4896,CUST-1471
+ORD-100514,2026-04-28,ПФО,Дом и быт,partner,completed,7618,CUST-1308
+ORD-100515,2026-06-06,СЗФО,Книги,partner,cancelled,2092,CUST-1257
+ORD-100516,2026-04-26,ЮФО,Спорт,partner,completed,4462,CUST-1007
+ORD-100517,2026-05-08,СЗФО,Книги,retail,completed,5366,CUST-1592
+ORD-100518,2026-06-20,ЦФО,Одежда,retail,cancelled,1874,CUST-1015
+ORD-100519,2026-05-13,ПФО,Спорт,retail,pending,2978,CUST-1436
+ORD-100520,2026-05-03,СЗФО,Спорт,mobile,pending,1760,CUST-1311
+ORD-100521,2026-05-13,ПФО,Одежда,mobile,pending,5252,CUST-1011
+ORD-100522,2026-04-06,СФО,Дом и быт,mobile,pending,7852,CUST-1217
+ORD-100523,2026-04-12,ЮФО,Одежда,partner,completed,3689,CUST-1020
+ORD-100524,2026-06-25,ЦФО,Электроника,retail,completed,20367,CUST-1298
+ORD-100525,2026-04-11,СФО,Книги,retail,completed,4231,CUST-1280
+ORD-100526,2026-05-21,ЦФО,Спорт,retail,completed,2273,CUST-1130
+ORD-100527,2026-05-10,ЦФО,Спорт,mobile,completed,2216,CUST-1351
+ORD-100528,2026-05-03,ПФО,Одежда,partner,completed,3315,CUST-1017
+ORD-100529,2026-04-27,СФО,Одежда,mobile,completed,2155,CUST-1075
+ORD-100530,2026-04-06,СФО,Электроника,web,completed,5942,CUST-1576
+ORD-100531,2026-05-06,ЦФО,Электроника,retail,completed,6826,CUST-1030
+ORD-100532,2026-05-01,ПФО,Одежда,retail,completed,5526,CUST-1259
+ORD-100533,2026-06-16,ПФО,Книги,mobile,completed,1263,CUST-1420
+ORD-100534,2026-05-18,СЗФО,Электроника,mobile,completed,13244,CUST-1281
+ORD-100535,2026-04-05,СЗФО,Спорт,web,cancelled,3042,CUST-1196
+ORD-100536,2026-04-07,УФО,Спорт,web,cancelled,2888,CUST-1530
+ORD-100537,2026-04-21,СФО,Спорт,mobile,cancelled,1742,CUST-1582
+ORD-100538,2026-05-14,СФО,Одежда,retail,completed,4219,CUST-1046
+ORD-100539,2026-06-15,СФО,Книги,retail,cancelled,2385,CUST-1565
+ORD-100540,2026-06-15,ЦФО,Электроника,retail,completed,17182,CUST-1361
+ORD-100541,2026-04-27,СФО,Дом и быт,partner,cancelled,4868,CUST-1119
+ORD-100542,2026-04-25,СФО,Спорт,partner,completed,1767,CUST-1313
+ORD-100543,2026-06-01,СЗФО,Спорт,mobile,completed,5436,CUST-1476
+ORD-100544,2026-05-10,ЮФО,Книги,partner,pending,4240,CUST-1288
+ORD-100545,2026-05-08,УФО,Дом и быт,mobile,cancelled,6276,CUST-1094
+ORD-100546,2026-05-13,УФО,Книги,retail,pending,2534,CUST-1451
+ORD-100547,2026-05-04,СЗФО,Спорт,partner,completed,5112,CUST-1116
+ORD-100548,2026-06-21,СЗФО,Электроника,mobile,pending,9429,CUST-1114
+ORD-100549,2026-04-26,СФО,Спорт,retail,completed,4601,CUST-1067
+ORD-100550,2026-05-19,ЦФО,Электроника,web,cancelled,14596,CUST-1348
+ORD-100551,2026-04-07,СФО,Спорт,retail,completed,2761,CUST-1217
+ORD-100552,2026-04-13,УФО,Электроника,retail,completed,15581,CUST-1191
+ORD-100553,2026-04-20,СЗФО,Дом и быт,mobile,completed,3283,CUST-1350
+ORD-100554,2026-05-15,СФО,Одежда,retail,pending,5510,CUST-1258
+ORD-100555,2026-06-28,ЦФО,Дом и быт,web,cancelled,9663,CUST-1468
+ORD-100556,2026-04-21,УФО,Одежда,mobile,completed,4717,CUST-1053
+ORD-100557,2026-06-14,ЮФО,Книги,retail,completed,2430,CUST-1257
+ORD-100558,2026-05-02,УФО,Книги,retail,completed,4493,CUST-1005
+ORD-100559,2026-04-17,СЗФО,Одежда,partner,completed,3513,CUST-1416
+ORD-100560,2026-04-13,ЮФО,Дом и быт,mobile,completed,5045,CUST-1250
+ORD-100561,2026-06-10,ПФО,Одежда,partner,cancelled,1559,CUST-1063
+ORD-100562,2026-05-05,ЦФО,Электроника,retail,cancelled,5761,CUST-1507
+ORD-100563,2026-04-04,ЦФО,Одежда,partner,completed,4903,CUST-1012
+ORD-100564,2026-04-11,ЮФО,Дом и быт,mobile,pending,9629,CUST-1283
+ORD-100565,2026-05-23,СЗФО,Спорт,web,completed,2112,CUST-1562
+ORD-100566,2026-05-27,СЗФО,Дом и быт,retail,completed,9278,CUST-1170
+ORD-100567,2026-06-07,ПФО,Спорт,partner,pending,1525,CUST-1004
+ORD-100568,2026-05-19,СЗФО,Электроника,partner,pending,17536,CUST-1397
+ORD-100569,2026-06-18,ПФО,Одежда,web,pending,2708,CUST-1346
+ORD-100570,2026-05-18,СФО,Одежда,mobile,completed,1324,CUST-1115
+ORD-100571,2026-05-28,ЮФО,Электроника,retail,completed,6434,CUST-1013
+ORD-100572,2026-06-20,УФО,Дом и быт,retail,cancelled,3506,CUST-1536
+ORD-100573,2026-06-20,ЦФО,Спорт,partner,cancelled,1440,CUST-1503
+ORD-100574,2026-06-02,ПФО,Дом и быт,mobile,completed,9165,CUST-1091
+ORD-100575,2026-06-28,УФО,Спорт,mobile,pending,2205,CUST-1419
+ORD-100576,2026-05-10,ПФО,Дом и быт,web,completed,7186,CUST-1475
+ORD-100577,2026-05-27,СФО,Книги,web,cancelled,2357,CUST-1266
+ORD-100578,2026-04-13,СЗФО,Книги,partner,completed,2088,CUST-1198
+ORD-100579,2026-06-07,УФО,Дом и быт,mobile,cancelled,3740,CUST-1123
+ORD-100580,2026-04-27,ЦФО,Спорт,web,completed,4073,CUST-1163
+ORD-100581,2026-06-09,ЮФО,Книги,mobile,completed,2551,CUST-1331
+ORD-100582,2026-05-09,ПФО,Электроника,retail,completed,12883,CUST-1083
+ORD-100583,2026-06-17,ПФО,Одежда,mobile,cancelled,3248,CUST-1508
+ORD-100584,2026-06-18,СФО,Дом и быт,web,completed,5264,CUST-1145
+ORD-100585,2026-05-21,ЮФО,Электроника,web,completed,8090,CUST-1193
+ORD-100586,2026-05-14,СФО,Электроника,partner,pending,21814,CUST-1442
+ORD-100587,2026-06-10,ПФО,Электроника,web,completed,22254,CUST-1276
+ORD-100588,2026-05-24,СФО,Электроника,mobile,completed,19045,CUST-1178
+ORD-100589,2026-04-07,СФО,Дом и быт,web,pending,8875,CUST-1187
+ORD-100590,2026-04-06,СФО,Книги,mobile,completed,1147,CUST-1424
+ORD-100591,2026-04-08,ПФО,Дом и быт,mobile,pending,7328,CUST-1597
+ORD-100592,2026-06-14,ЮФО,Книги,retail,completed,4765,CUST-1237
+ORD-100593,2026-04-04,ЮФО,Дом и быт,retail,cancelled,5832,CUST-1135
+ORD-100594,2026-05-07,СЗФО,Книги,mobile,cancelled,5045,CUST-1349
+ORD-100595,2026-04-07,УФО,Спорт,partner,completed,3371,CUST-1479
+ORD-100596,2026-04-14,ПФО,Дом и быт,mobile,cancelled,9451,CUST-1420
+ORD-100597,2026-04-27,УФО,Спорт,partner,completed,4094,CUST-1075
+ORD-100598,2026-04-14,СЗФО,Одежда,partner,completed,3552,CUST-1161
+ORD-100599,2026-06-21,СФО,Дом и быт,partner,cancelled,2499,CUST-1121
+ORD-100600,2026-04-09,ЦФО,Электроника,mobile,completed,6957,CUST-1161
+ORD-100601,2026-04-04,ЦФО,Книги,mobile,completed,4494,CUST-1467
+ORD-100602,2026-06-16,УФО,Книги,retail,completed,3132,CUST-1052
+ORD-100603,2026-04-26,СЗФО,Электроника,mobile,completed,12401,CUST-1100
+ORD-100604,2026-04-01,ЦФО,Дом и быт,web,completed,5172,CUST-1560
+ORD-100605,2026-04-23,УФО,Дом и быт,partner,pending,4911,CUST-1004
+ORD-100606,2026-06-23,ЮФО,Спорт,mobile,completed,1278,CUST-1595
+ORD-100607,2026-06-07,ЦФО,Электроника,web,pending,13768,CUST-1565
+ORD-100608,2026-05-26,СФО,Электроника,partner,completed,22921,CUST-1458
+ORD-100609,2026-04-23,ЮФО,Спорт,retail,completed,1701,CUST-1154
+ORD-100610,2026-05-05,СФО,Одежда,partner,completed,5233,CUST-1147
+ORD-100611,2026-06-12,ЦФО,Электроника,retail,completed,10153,CUST-1339
+ORD-100612,2026-05-12,УФО,Электроника,partner,completed,25621,CUST-1204
+ORD-100613,2026-05-06,УФО,Дом и быт,mobile,completed,7729,CUST-1485
+ORD-100614,2026-06-21,СФО,Электроника,mobile,completed,15209,CUST-1575
+ORD-100615,2026-05-26,ЦФО,Электроника,mobile,pending,9180,CUST-1033
+ORD-100616,2026-06-07,СФО,Дом и быт,partner,completed,12234,CUST-1044
+ORD-100617,2026-04-09,ЦФО,Электроника,mobile,pending,12928,CUST-1350
+ORD-100618,2026-04-07,ЦФО,Дом и быт,retail,completed,6712,CUST-1434
+ORD-100619,2026-04-05,ЮФО,Спорт,partner,cancelled,2738,CUST-1094
+ORD-100620,2026-05-10,ЮФО,Спорт,partner,completed,2560,CUST-1198
+ORD-100621,2026-04-07,СЗФО,Книги,mobile,pending,3480,CUST-1267
+ORD-100622,2026-05-05,ЦФО,Электроника,partner,completed,26713,CUST-1363
+ORD-100623,2026-04-03,ЦФО,Одежда,mobile,completed,3965,CUST-1198
+ORD-100624,2026-04-12,УФО,Дом и быт,mobile,completed,9564,CUST-1400
+ORD-100625,2026-05-12,УФО,Дом и быт,mobile,completed,10281,CUST-1044
+ORD-100626,2026-06-02,СЗФО,Спорт,web,cancelled,5255,CUST-1518
+ORD-100627,2026-04-08,УФО,Спорт,web,completed,3407,CUST-1367
+ORD-100628,2026-04-06,ЦФО,Электроника,mobile,completed,23982,CUST-1257
+ORD-100629,2026-06-05,ЦФО,Одежда,mobile,completed,2264,CUST-1294
+ORD-100630,2026-04-01,СЗФО,Одежда,retail,completed,1776,CUST-1363
+ORD-100631,2026-04-06,УФО,Книги,retail,pending,1120,CUST-1375
+ORD-100632,2026-06-14,ЦФО,Спорт,mobile,pending,5671,CUST-1167
+ORD-100633,2026-04-18,ЮФО,Книги,retail,completed,4488,CUST-1422
+ORD-100634,2026-06-19,УФО,Одежда,mobile,pending,3771,CUST-1561
+ORD-100635,2026-04-19,СФО,Электроника,partner,completed,6044,CUST-1020
+ORD-100636,2026-04-14,СЗФО,Книги,web,pending,3197,CUST-1300
+ORD-100637,2026-04-11,УФО,Книги,retail,pending,3328,CUST-1059
+ORD-100638,2026-04-23,СФО,Книги,mobile,completed,2636,CUST-1530
+ORD-100639,2026-04-02,ЮФО,Книги,retail,cancelled,2965,CUST-1402
+ORD-100640,2026-06-21,СФО,Электроника,retail,completed,19077,CUST-1353
+ORD-100641,2026-04-05,ПФО,Одежда,web,completed,3434,CUST-1289
+ORD-100642,2026-06-02,ЮФО,Книги,web,pending,1815,CUST-1271
+ORD-100643,2026-06-14,ЮФО,Электроника,retail,completed,8891,CUST-1379
+ORD-100644,2026-05-07,ЮФО,Электроника,partner,cancelled,19951,CUST-1540
+ORD-100645,2026-06-26,СФО,Электроника,partner,completed,10989,CUST-1416
+ORD-100646,2026-04-05,УФО,Дом и быт,partner,completed,4711,CUST-1151
+ORD-100647,2026-04-02,ЦФО,Электроника,mobile,completed,20441,CUST-1089
+ORD-100648,2026-05-19,ПФО,Книги,web,pending,3482,CUST-1509
+ORD-100649,2026-06-18,ЦФО,Книги,web,completed,1559,CUST-1246
+ORD-100650,2026-06-02,ЮФО,Дом и быт,mobile,completed,7025,CUST-1559
+ORD-100651,2026-05-11,ПФО,Электроника,partner,completed,20376,CUST-1220
+ORD-100652,2026-04-09,ПФО,Одежда,mobile,completed,2865,CUST-1503
+ORD-100653,2026-06-06,СФО,Одежда,mobile,cancelled,2614,CUST-1190
+ORD-100654,2026-04-22,СФО,Одежда,web,cancelled,4648,CUST-1308
+ORD-100655,2026-06-02,СФО,Одежда,partner,completed,3991,CUST-1146
+ORD-100656,2026-06-23,СФО,Электроника,retail,completed,10624,CUST-1269
+ORD-100657,2026-04-14,УФО,Одежда,partner,completed,3352,CUST-1490
+ORD-100658,2026-04-25,УФО,Спорт,mobile,completed,3666,CUST-1556
+ORD-100659,2026-04-08,УФО,Спорт,retail,completed,4209,CUST-1326
+ORD-100660,2026-04-23,ПФО,Спорт,web,completed,2381,CUST-1433
+ORD-100661,2026-04-24,ПФО,Дом и быт,partner,pending,4084,CUST-1106
+ORD-100662,2026-05-15,ПФО,Электроника,web,completed,18540,CUST-1119
+ORD-100663,2026-06-21,СЗФО,Книги,partner,completed,5052,CUST-1394
+ORD-100664,2026-04-20,СФО,Спорт,mobile,completed,3374,CUST-1317
+ORD-100665,2026-04-22,СФО,Спорт,web,pending,1514,CUST-1490
+ORD-100666,2026-04-19,ПФО,Электроника,retail,completed,4813,CUST-1541
+ORD-100667,2026-04-14,СЗФО,Книги,retail,completed,2985,CUST-1237
+ORD-100668,2026-06-03,СЗФО,Дом и быт,retail,completed,10178,CUST-1363
+ORD-100669,2026-05-04,СЗФО,Спорт,web,completed,5202,CUST-1150
+ORD-100670,2026-05-19,СЗФО,Книги,web,completed,3259,CUST-1238
+ORD-100671,2026-04-03,ЦФО,Спорт,web,pending,1533,CUST-1320
+ORD-100672,2026-04-21,УФО,Спорт,mobile,completed,3787,CUST-1001
+ORD-100673,2026-05-05,СЗФО,Спорт,mobile,pending,3848,CUST-1449
+ORD-100674,2026-06-06,СЗФО,Одежда,retail,completed,5766,CUST-1322
+ORD-100675,2026-06-27,СЗФО,Дом и быт,partner,completed,5861,CUST-1158
+ORD-100676,2026-04-13,ЦФО,Одежда,mobile,pending,2526,CUST-1482
+ORD-100677,2026-06-18,ЦФО,Электроника,mobile,cancelled,25763,CUST-1050
+ORD-100678,2026-06-01,ПФО,Книги,partner,completed,2169,CUST-1462
+ORD-100679,2026-04-24,УФО,Дом и быт,mobile,completed,5202,CUST-1163
+ORD-100680,2026-06-13,ПФО,Одежда,retail,completed,2486,CUST-1306
+ORD-100681,2026-06-22,СЗФО,Дом и быт,partner,completed,6255,CUST-1094
+ORD-100682,2026-05-01,СЗФО,Дом и быт,web,completed,11133,CUST-1255
+ORD-100683,2026-05-02,ЦФО,Спорт,web,cancelled,3239,CUST-1457
+ORD-100684,2026-04-04,УФО,Электроника,mobile,completed,20716,CUST-1468
+ORD-100685,2026-04-25,СФО,Книги,retail,completed,3991,CUST-1474
+ORD-100686,2026-06-16,СЗФО,Спорт,partner,completed,4425,CUST-1026
+ORD-100687,2026-05-12,УФО,Одежда,retail,cancelled,3556,CUST-1514
+ORD-100688,2026-05-12,УФО,Книги,web,completed,1681,CUST-1191
+ORD-100689,2026-06-07,СФО,Спорт,retail,pending,1452,CUST-1571
+ORD-100690,2026-06-24,ЮФО,Электроника,partner,pending,27980,CUST-1454
+ORD-100691,2026-04-27,ЦФО,Одежда,retail,completed,4738,CUST-1026
+ORD-100692,2026-04-11,ЮФО,Спорт,web,cancelled,1622,CUST-1038
+ORD-100693,2026-06-16,ЦФО,Дом и быт,web,pending,2690,CUST-1335
+ORD-100694,2026-04-04,ЦФО,Книги,mobile,completed,4184,CUST-1060
+ORD-100695,2026-04-22,ЦФО,Одежда,web,completed,3114,CUST-1176
+ORD-100696,2026-06-14,СЗФО,Электроника,retail,cancelled,15659,CUST-1531
+ORD-100697,2026-04-15,СЗФО,Электроника,retail,pending,9981,CUST-1265
+ORD-100698,2026-04-25,СФО,Спорт,partner,cancelled,1878,CUST-1193
+ORD-100699,2026-05-15,УФО,Книги,web,completed,3542,CUST-1002
+ORD-100700,2026-06-14,СЗФО,Дом и быт,web,cancelled,11943,CUST-1400
+ORD-100701,2026-05-09,ПФО,Дом и быт,partner,completed,6246,CUST-1177
+ORD-100702,2026-04-27,СЗФО,Спорт,web,completed,3576,CUST-1464
+ORD-100703,2026-06-24,ПФО,Электроника,retail,cancelled,11418,CUST-1187
+ORD-100704,2026-04-25,ЮФО,Спорт,partner,pending,3744,CUST-1401
+ORD-100705,2026-04-14,ЮФО,Электроника,retail,completed,11642,CUST-1378
+ORD-100706,2026-05-22,СФО,Спорт,mobile,completed,1188,CUST-1102
+ORD-100707,2026-04-23,СФО,Одежда,mobile,completed,1353,CUST-1403
+ORD-100708,2026-05-07,ЮФО,Книги,mobile,completed,2659,CUST-1482
+ORD-100709,2026-04-16,ЮФО,Спорт,mobile,completed,3127,CUST-1583
+ORD-100710,2026-04-06,ЦФО,Спорт,web,completed,1662,CUST-1006
+ORD-100711,2026-05-26,УФО,Дом и быт,partner,pending,7799,CUST-1081
+ORD-100712,2026-05-08,ЮФО,Дом и быт,web,completed,2617,CUST-1041
+ORD-100713,2026-06-18,ЦФО,Книги,partner,cancelled,2579,CUST-1592
+ORD-100714,2026-04-10,ЮФО,Одежда,retail,completed,3023,CUST-1336
+ORD-100715,2026-05-06,ЦФО,Спорт,retail,completed,1195,CUST-1193
+ORD-100716,2026-04-06,ПФО,Дом и быт,web,completed,6765,CUST-1329
+ORD-100717,2026-04-05,ЮФО,Электроника,mobile,pending,7114,CUST-1016
+ORD-100718,2026-06-21,ПФО,Спорт,retail,pending,2621,CUST-1323
+ORD-100719,2026-06-01,СФО,Электроника,web,cancelled,15554,CUST-1060
+ORD-100720,2026-05-08,ПФО,Одежда,web,pending,5269,CUST-1476
+ORD-100721,2026-05-06,ПФО,Дом и быт,retail,completed,8090,CUST-1042
+ORD-100722,2026-04-09,ЦФО,Спорт,retail,cancelled,2846,CUST-1253
+ORD-100723,2026-06-22,ЦФО,Книги,partner,pending,4003,CUST-1343
+ORD-100724,2026-05-05,ЮФО,Книги,partner,completed,2581,CUST-1299
+ORD-100725,2026-06-01,ЮФО,Одежда,web,cancelled,4602,CUST-1115
+ORD-100726,2026-06-17,СЗФО,Спорт,mobile,pending,1957,CUST-1373
+ORD-100727,2026-06-24,ЮФО,Спорт,web,cancelled,5952,CUST-1091
+ORD-100728,2026-04-09,ЮФО,Одежда,partner,completed,3328,CUST-1239
+ORD-100729,2026-05-26,СФО,Книги,mobile,cancelled,4669,CUST-1133
+ORD-100730,2026-05-27,ЮФО,Спорт,mobile,pending,3529,CUST-1162
+ORD-100731,2026-05-10,ЮФО,Книги,mobile,cancelled,4533,CUST-1013
+ORD-100732,2026-05-24,ПФО,Дом и быт,web,completed,2834,CUST-1454
+ORD-100733,2026-04-22,СЗФО,Одежда,mobile,completed,1842,CUST-1439
+ORD-100734,2026-04-09,СЗФО,Одежда,web,cancelled,1502,CUST-1423
+ORD-100735,2026-05-04,УФО,Дом и быт,mobile,completed,10142,CUST-1308
+ORD-100736,2026-05-04,ПФО,Одежда,mobile,cancelled,2780,CUST-1484
+ORD-100737,2026-04-17,ЮФО,Электроника,retail,cancelled,9781,CUST-1023
+ORD-100738,2026-06-07,ЮФО,Одежда,web,cancelled,3318,CUST-1404
+ORD-100739,2026-05-11,ПФО,Спорт,web,completed,2988,CUST-1325
+ORD-100740,2026-06-27,ЮФО,Дом и быт,retail,pending,6837,CUST-1064
+ORD-100741,2026-06-27,СЗФО,Книги,partner,completed,2644,CUST-1064
+ORD-100742,2026-04-04,УФО,Электроника,web,completed,5933,CUST-1342
+ORD-100743,2026-06-07,ПФО,Одежда,mobile,cancelled,2037,CUST-1061
+ORD-100744,2026-06-04,ПФО,Одежда,mobile,pending,6012,CUST-1289
+ORD-100745,2026-04-07,ПФО,Электроника,web,cancelled,8029,CUST-1266
+ORD-100746,2026-04-01,СФО,Спорт,partner,cancelled,3807,CUST-1471
+ORD-100747,2026-05-08,СФО,Одежда,web,pending,5242,CUST-1216
+ORD-100748,2026-06-04,СФО,Дом и быт,retail,cancelled,3363,CUST-1270
+ORD-100749,2026-06-13,ЮФО,Дом и быт,web,completed,5966,CUST-1460
+ORD-100750,2026-04-06,СФО,Дом и быт,retail,completed,8001,CUST-1230
+ORD-100751,2026-05-11,УФО,Книги,mobile,cancelled,1329,CUST-1195
+ORD-100752,2026-05-28,СЗФО,Одежда,web,completed,2794,CUST-1192
+ORD-100753,2026-05-23,СФО,Дом и быт,mobile,cancelled,4208,CUST-1333
+ORD-100754,2026-05-13,УФО,Дом и быт,mobile,completed,8384,CUST-1591
+ORD-100755,2026-05-18,СФО,Книги,partner,completed,3711,CUST-1505
+ORD-100756,2026-06-15,УФО,Книги,web,completed,2617,CUST-1052
+ORD-100757,2026-04-04,СЗФО,Дом и быт,retail,pending,9431,CUST-1200
+ORD-100758,2026-06-02,ЦФО,Дом и быт,mobile,completed,7471,CUST-1269
+ORD-100759,2026-04-09,ПФО,Одежда,mobile,completed,4465,CUST-1321
+ORD-100760,2026-06-05,ПФО,Дом и быт,mobile,completed,6334,CUST-1292
+ORD-100761,2026-05-19,СЗФО,Электроника,retail,cancelled,21797,CUST-1094
+ORD-100762,2026-04-27,ЦФО,Дом и быт,partner,completed,6773,CUST-1279
+ORD-100763,2026-04-10,СЗФО,Электроника,partner,completed,20828,CUST-1341
+ORD-100764,2026-05-22,ЮФО,Дом и быт,mobile,completed,7099,CUST-1049
+ORD-100765,2026-05-27,УФО,Дом и быт,mobile,cancelled,3781,CUST-1014
+ORD-100766,2026-04-26,УФО,Электроника,mobile,pending,10129,CUST-1324
+ORD-100767,2026-05-10,ЮФО,Спорт,partner,completed,1150,CUST-1590
+ORD-100768,2026-04-15,СФО,Одежда,retail,pending,1415,CUST-1071
+ORD-100769,2026-06-23,СЗФО,Одежда,partner,completed,2831,CUST-1334
+ORD-100770,2026-04-09,ЦФО,Одежда,web,cancelled,1638,CUST-1171
+ORD-100771,2026-05-28,ЦФО,Книги,mobile,completed,3046,CUST-1235
+ORD-100772,2026-04-03,ЦФО,Книги,retail,completed,4960,CUST-1034
+ORD-100773,2026-04-17,ЮФО,Спорт,partner,completed,3608,CUST-1359
+ORD-100774,2026-06-11,ЦФО,Одежда,retail,completed,1865,CUST-1533
+ORD-100775,2026-04-01,ЮФО,Одежда,mobile,completed,2461,CUST-1415
+ORD-100776,2026-05-05,УФО,Одежда,mobile,cancelled,3254,CUST-1404
+ORD-100777,2026-05-14,ПФО,Спорт,mobile,completed,1819,CUST-1203
+ORD-100778,2026-04-15,СФО,Дом и быт,partner,completed,2552,CUST-1292
+ORD-100779,2026-05-09,ПФО,Электроника,mobile,completed,13810,CUST-1416
+ORD-100780,2026-04-21,СЗФО,Электроника,web,completed,22823,CUST-1000
+ORD-100781,2026-04-23,ЦФО,Книги,web,pending,3764,CUST-1509
+ORD-100782,2026-04-12,ЮФО,Дом и быт,mobile,completed,8918,CUST-1091
+ORD-100783,2026-06-20,СЗФО,Спорт,partner,cancelled,4368,CUST-1556
+ORD-100784,2026-06-22,УФО,Книги,web,completed,2540,CUST-1199
+ORD-100785,2026-05-26,УФО,Электроника,partner,completed,22863,CUST-1083
+ORD-100786,2026-04-07,СФО,Электроника,mobile,cancelled,10675,CUST-1573
+ORD-100787,2026-04-10,ПФО,Спорт,partner,pending,3445,CUST-1274
+ORD-100788,2026-05-27,ПФО,Книги,web,cancelled,5555,CUST-1320
+ORD-100789,2026-04-11,СФО,Одежда,mobile,completed,3770,CUST-1056
+ORD-100790,2026-05-02,СФО,Книги,partner,pending,3496,CUST-1157
+ORD-100791,2026-06-19,УФО,Одежда,mobile,cancelled,1571,CUST-1587
+ORD-100792,2026-06-02,ЦФО,Дом и быт,mobile,cancelled,4884,CUST-1469
+ORD-100793,2026-05-15,ЦФО,Книги,web,pending,1593,CUST-1483
+ORD-100794,2026-06-28,ПФО,Книги,partner,cancelled,3684,CUST-1013
+ORD-100795,2026-05-18,ЦФО,Спорт,web,completed,3056,CUST-1370
+ORD-100796,2026-06-11,ПФО,Спорт,partner,pending,1703,CUST-1294
+ORD-100797,2026-06-25,СЗФО,Одежда,partner,completed,3803,CUST-1533
+ORD-100798,2026-04-07,СФО,Электроника,mobile,pending,14506,CUST-1561
+ORD-100799,2026-05-13,ПФО,Электроника,mobile,completed,20839,CUST-1259
+ORD-100800,2026-06-28,ПФО,Электроника,partner,completed,18281,CUST-1232
+ORD-100801,2026-04-18,ПФО,Книги,partner,completed,3562,CUST-1426
+ORD-100802,2026-04-20,УФО,Книги,mobile,completed,3486,CUST-1291
+ORD-100803,2026-05-02,ПФО,Книги,mobile,pending,4097,CUST-1159
+ORD-100804,2026-06-01,УФО,Книги,retail,completed,2836,CUST-1434
+ORD-100805,2026-05-22,СЗФО,Одежда,mobile,cancelled,5352,CUST-1132
+ORD-100806,2026-06-05,ПФО,Электроника,mobile,cancelled,24162,CUST-1137
+ORD-100807,2026-05-03,ЦФО,Дом и быт,retail,cancelled,3261,CUST-1225
+ORD-100808,2026-05-25,ЦФО,Дом и быт,mobile,completed,7173,CUST-1217
+ORD-100809,2026-04-28,ПФО,Книги,web,completed,2386,CUST-1301
+ORD-100810,2026-05-06,ЮФО,Книги,web,completed,4136,CUST-1232
+ORD-100811,2026-04-01,СЗФО,Книги,mobile,pending,3716,CUST-1561
+ORD-100812,2026-06-18,СЗФО,Дом и быт,web,cancelled,6004,CUST-1595
+ORD-100813,2026-05-04,СФО,Одежда,partner,completed,3944,CUST-1302
+ORD-100814,2026-04-27,УФО,Электроника,mobile,completed,18292,CUST-1550
+ORD-100815,2026-05-15,СФО,Электроника,mobile,pending,8148,CUST-1399
+ORD-100816,2026-04-19,ЦФО,Спорт,retail,completed,3593,CUST-1326
+ORD-100817,2026-05-16,ПФО,Книги,mobile,completed,4601,CUST-1290
+ORD-100818,2026-06-21,СФО,Электроника,partner,pending,20155,CUST-1528
+ORD-100819,2026-05-09,УФО,Электроника,retail,completed,18034,CUST-1387
+ORD-100820,2026-05-01,ЮФО,Спорт,mobile,completed,2122,CUST-1037
+ORD-100821,2026-04-08,УФО,Одежда,retail,pending,1675,CUST-1217
+ORD-100822,2026-04-12,ЮФО,Спорт,retail,completed,4050,CUST-1227
+ORD-100823,2026-05-19,УФО,Книги,mobile,completed,4229,CUST-1308
+ORD-100824,2026-05-27,СЗФО,Книги,partner,completed,1725,CUST-1391
+ORD-100825,2026-05-19,СЗФО,Дом и быт,mobile,completed,7952,CUST-1197
+ORD-100826,2026-06-16,УФО,Электроника,partner,completed,11523,CUST-1136
+ORD-100827,2026-06-10,УФО,Электроника,web,pending,14273,CUST-1165
+ORD-100828,2026-05-12,ЦФО,Электроника,retail,pending,10820,CUST-1174
+ORD-100829,2026-06-02,ЮФО,Одежда,partner,completed,2804,CUST-1562
+ORD-100830,2026-05-01,СЗФО,Дом и быт,mobile,completed,7829,CUST-1198
+ORD-100831,2026-05-01,ЦФО,Дом и быт,retail,completed,9591,CUST-1525
+ORD-100832,2026-06-02,ЦФО,Электроника,mobile,pending,13301,CUST-1103
+ORD-100833,2026-05-27,ЮФО,Дом и быт,web,completed,3205,CUST-1214
+ORD-100834,2026-05-09,СФО,Дом и быт,partner,cancelled,4967,CUST-1232
+ORD-100835,2026-06-26,СФО,Спорт,retail,cancelled,4195,CUST-1432
+ORD-100836,2026-04-26,УФО,Электроника,mobile,cancelled,14523,CUST-1220
+ORD-100837,2026-04-11,УФО,Книги,web,completed,4077,CUST-1523
+ORD-100838,2026-06-04,ПФО,Электроника,partner,completed,26787,CUST-1243
+ORD-100839,2026-04-11,СЗФО,Книги,partner,completed,4387,CUST-1385
+ORD-100840,2026-05-27,СФО,Дом и быт,partner,cancelled,2947,CUST-1125
+ORD-100841,2026-04-06,ЮФО,Одежда,retail,completed,2360,CUST-1446
+ORD-100842,2026-05-28,СЗФО,Спорт,retail,pending,3130,CUST-1428
+ORD-100843,2026-06-05,ПФО,Книги,mobile,completed,3233,CUST-1594
+ORD-100844,2026-05-13,УФО,Электроника,partner,completed,19799,CUST-1542
+ORD-100845,2026-06-22,СФО,Спорт,web,completed,5838,CUST-1325
+ORD-100846,2026-05-15,ПФО,Одежда,partner,completed,5208,CUST-1245
+ORD-100847,2026-05-26,СФО,Дом и быт,web,pending,6074,CUST-1032
+ORD-100848,2026-06-11,ЮФО,Одежда,mobile,completed,4551,CUST-1332
+ORD-100849,2026-05-12,ЮФО,Дом и быт,retail,completed,2608,CUST-1182
+ORD-100850,2026-06-24,УФО,Книги,web,completed,3353,CUST-1096
+ORD-100851,2026-06-20,ЮФО,Книги,partner,completed,5129,CUST-1079
+ORD-100852,2026-04-01,ЮФО,Спорт,web,completed,2989,CUST-1252
+ORD-100853,2026-05-28,УФО,Одежда,retail,cancelled,2574,CUST-1023
+ORD-100854,2026-04-22,УФО,Одежда,mobile,completed,4513,CUST-1118
+ORD-100855,2026-05-20,ЦФО,Электроника,retail,completed,21510,CUST-1575
+ORD-100856,2026-06-05,ЮФО,Книги,mobile,pending,5206,CUST-1128
+ORD-100857,2026-05-14,СФО,Спорт,web,completed,2610,CUST-1316
+ORD-100858,2026-05-22,СФО,Книги,web,pending,1529,CUST-1498
+ORD-100859,2026-04-23,СФО,Дом и быт,web,completed,5256,CUST-1458
+ORD-100860,2026-05-24,ЮФО,Дом и быт,mobile,completed,4369,CUST-1405
+ORD-100861,2026-04-17,ЮФО,Спорт,web,cancelled,2055,CUST-1486
+ORD-100862,2026-06-23,ПФО,Одежда,retail,completed,2903,CUST-1589
+ORD-100863,2026-04-18,СФО,Дом и быт,web,completed,6437,CUST-1446
+ORD-100864,2026-05-19,СФО,Книги,partner,cancelled,4645,CUST-1329
+ORD-100865,2026-06-16,ЦФО,Электроника,retail,pending,20837,CUST-1355
+ORD-100866,2026-06-09,ЦФО,Одежда,web,cancelled,4264,CUST-1361
+ORD-100867,2026-06-10,СФО,Спорт,partner,completed,2517,CUST-1160
+ORD-100868,2026-04-03,УФО,Электроника,mobile,completed,16695,CUST-1275
+ORD-100869,2026-04-02,ЦФО,Книги,partner,completed,2928,CUST-1239
+ORD-100870,2026-05-03,СЗФО,Спорт,partner,completed,3194,CUST-1184
+ORD-100871,2026-06-28,ЦФО,Одежда,partner,completed,4879,CUST-1543
+ORD-100872,2026-05-08,СФО,Дом и быт,web,completed,5656,CUST-1446
+ORD-100873,2026-04-28,УФО,Дом и быт,partner,cancelled,6398,CUST-1051
+ORD-100874,2026-04-15,ЮФО,Одежда,mobile,cancelled,2794,CUST-1526
+ORD-100875,2026-06-20,ЮФО,Дом и быт,partner,cancelled,4100,CUST-1326
+ORD-100876,2026-06-01,ПФО,Книги,web,cancelled,2064,CUST-1219
+ORD-100877,2026-06-06,ЮФО,Дом и быт,retail,cancelled,2615,CUST-1151
+ORD-100878,2026-04-20,ЮФО,Электроника,partner,completed,22884,CUST-1378
+ORD-100879,2026-05-18,ЦФО,Электроника,partner,completed,23564,CUST-1505
+ORD-100880,2026-06-11,УФО,Книги,web,completed,5344,CUST-1049
+ORD-100881,2026-04-06,ПФО,Электроника,web,completed,7487,CUST-1381
+ORD-100882,2026-06-21,ЦФО,Книги,mobile,completed,3080,CUST-1167
+ORD-100883,2026-06-16,ПФО,Электроника,web,completed,7620,CUST-1106
+ORD-100884,2026-06-01,СЗФО,Спорт,retail,completed,5252,CUST-1569
+ORD-100885,2026-04-08,СЗФО,Электроника,mobile,pending,11912,CUST-1107
+ORD-100886,2026-06-28,СЗФО,Электроника,mobile,completed,29317,CUST-1008
+ORD-100887,2026-05-20,УФО,Книги,mobile,completed,5156,CUST-1585
+ORD-100888,2026-05-08,СФО,Спорт,mobile,completed,2233,CUST-1208
+ORD-100889,2026-05-09,СЗФО,Спорт,mobile,completed,5406,CUST-1440
+ORD-100890,2026-05-05,УФО,Дом и быт,mobile,completed,10434,CUST-1367
+ORD-100891,2026-06-23,ЦФО,Дом и быт,mobile,completed,5891,CUST-1017
+ORD-100892,2026-04-03,УФО,Одежда,retail,completed,4457,CUST-1027
+ORD-100893,2026-06-20,ЦФО,Одежда,web,pending,4524,CUST-1551
+ORD-100894,2026-04-14,ПФО,Одежда,web,pending,3375,CUST-1401
+ORD-100895,2026-05-15,ЦФО,Одежда,partner,cancelled,2521,CUST-1458
+ORD-100896,2026-06-02,УФО,Спорт,partner,completed,5969,CUST-1015
+ORD-100897,2026-06-18,ПФО,Спорт,web,completed,4973,CUST-1484
+ORD-100898,2026-05-15,ЦФО,Одежда,retail,completed,1462,CUST-1402
+ORD-100899,2026-04-07,СФО,Одежда,partner,pending,3295,CUST-1488
+ORD-100900,2026-05-22,СЗФО,Одежда,mobile,completed,3364,CUST-1114
+ORD-100901,2026-06-13,ЦФО,Одежда,web,cancelled,1310,CUST-1243
+ORD-100902,2026-05-28,СЗФО,Одежда,mobile,pending,3945,CUST-1131
+ORD-100903,2026-04-11,ЦФО,Одежда,mobile,completed,1354,CUST-1583
+ORD-100904,2026-06-17,ЮФО,Одежда,mobile,completed,1490,CUST-1470
+ORD-100905,2026-04-12,СЗФО,Дом и быт,retail,cancelled,4914,CUST-1456
+ORD-100906,2026-05-22,УФО,Спорт,partner,completed,3992,CUST-1180
+ORD-100907,2026-05-15,УФО,Книги,mobile,completed,3730,CUST-1165
+ORD-100908,2026-04-18,ПФО,Спорт,mobile,completed,1427,CUST-1214
+ORD-100909,2026-05-26,ЦФО,Электроника,partner,completed,23343,CUST-1579
+ORD-100910,2026-06-24,СЗФО,Книги,retail,cancelled,3687,CUST-1410
+ORD-100911,2026-06-26,СЗФО,Одежда,partner,completed,5999,CUST-1172
+ORD-100912,2026-04-07,ЮФО,Одежда,partner,pending,4156,CUST-1289
+ORD-100913,2026-04-16,СЗФО,Одежда,partner,pending,1464,CUST-1167
+ORD-100914,2026-04-11,СЗФО,Одежда,partner,pending,2592,CUST-1526
+ORD-100915,2026-04-20,ЮФО,Одежда,partner,completed,1316,CUST-1390
+ORD-100916,2026-06-23,СФО,Дом и быт,retail,completed,8909,CUST-1125
+ORD-100917,2026-04-01,ПФО,Спорт,partner,completed,3599,CUST-1480
+ORD-100918,2026-05-12,ЦФО,Дом и быт,web,completed,7955,CUST-1519
+ORD-100919,2026-04-27,ЮФО,Дом и быт,partner,completed,4392,CUST-1228
+ORD-100920,2026-06-11,ПФО,Дом и быт,partner,completed,5356,CUST-1342
+ORD-100921,2026-06-06,ПФО,Спорт,mobile,completed,3133,CUST-1596
+ORD-100922,2026-04-04,СЗФО,Электроника,web,completed,21472,CUST-1246
+ORD-100923,2026-04-23,УФО,Электроника,partner,cancelled,20074,CUST-1547
+ORD-100924,2026-05-07,УФО,Дом и быт,mobile,pending,9315,CUST-1120
+ORD-100925,2026-04-13,ЦФО,Одежда,mobile,completed,2853,CUST-1296
+ORD-100926,2026-05-18,УФО,Одежда,web,pending,3137,CUST-1348
+ORD-100927,2026-05-27,УФО,Спорт,web,completed,3980,CUST-1155
+ORD-100928,2026-04-26,СФО,Дом и быт,web,cancelled,7055,CUST-1049
+ORD-100929,2026-06-01,УФО,Дом и быт,partner,completed,2998,CUST-1489
+ORD-100930,2026-06-25,ЦФО,Дом и быт,partner,cancelled,4217,CUST-1324
+ORD-100931,2026-04-25,ЦФО,Одежда,retail,completed,3773,CUST-1138
+ORD-100932,2026-05-27,УФО,Книги,retail,cancelled,1208,CUST-1002
+ORD-100933,2026-04-17,ЮФО,Спорт,retail,completed,1339,CUST-1194
+ORD-100934,2026-04-13,СЗФО,Книги,mobile,pending,2971,CUST-1519
+ORD-100935,2026-06-24,ЮФО,Дом и быт,mobile,completed,7438,CUST-1449
+ORD-100936,2026-04-18,ЦФО,Спорт,web,completed,4805,CUST-1330
+ORD-100937,2026-06-04,ПФО,Спорт,web,pending,5361,CUST-1377
+ORD-100938,2026-06-16,ПФО,Дом и быт,partner,completed,8971,CUST-1207
+ORD-100939,2026-06-07,ПФО,Книги,web,completed,3864,CUST-1293
+ORD-100940,2026-04-07,УФО,Книги,web,completed,2561,CUST-1451
+ORD-100941,2026-04-08,ЮФО,Книги,web,completed,1925,CUST-1238
+ORD-100942,2026-04-10,СФО,Спорт,partner,completed,2551,CUST-1006
+ORD-100943,2026-04-07,ЦФО,Спорт,web,completed,2889,CUST-1021
+ORD-100944,2026-06-16,СФО,Книги,mobile,pending,4012,CUST-1348
+ORD-100945,2026-04-12,ЦФО,Электроника,mobile,completed,15179,CUST-1265
+ORD-100946,2026-06-03,СФО,Дом и быт,retail,completed,5093,CUST-1292
+ORD-100947,2026-06-13,УФО,Книги,partner,completed,4485,CUST-1186
+ORD-100948,2026-06-07,ЮФО,Электроника,mobile,cancelled,16105,CUST-1014
+ORD-100949,2026-05-03,ЦФО,Одежда,retail,completed,2010,CUST-1217
+ORD-100950,2026-05-06,ЮФО,Одежда,mobile,cancelled,5396,CUST-1358
+ORD-100951,2026-04-07,УФО,Спорт,retail,completed,4106,CUST-1145
+ORD-100952,2026-06-15,ЦФО,Дом и быт,web,pending,5010,CUST-1529
+ORD-100953,2026-05-05,СЗФО,Электроника,mobile,pending,22733,CUST-1153
+ORD-100954,2026-05-23,СФО,Книги,retail,completed,3403,CUST-1026
+ORD-100955,2026-04-02,УФО,Спорт,mobile,cancelled,4479,CUST-1257
+ORD-100956,2026-05-08,СЗФО,Одежда,partner,completed,2781,CUST-1340
+ORD-100957,2026-05-12,ЮФО,Спорт,web,completed,2246,CUST-1524
+ORD-100958,2026-04-04,СФО,Книги,retail,completed,2624,CUST-1214
+ORD-100959,2026-04-13,ЦФО,Электроника,mobile,completed,6732,CUST-1192
+ORD-100960,2026-06-09,УФО,Одежда,web,pending,6001,CUST-1401
+ORD-100961,2026-06-28,УФО,Книги,web,completed,1866,CUST-1213
+ORD-100962,2026-05-12,ПФО,Книги,mobile,cancelled,5276,CUST-1017
+ORD-100963,2026-05-05,ЮФО,Книги,partner,pending,2791,CUST-1296
+ORD-100964,2026-06-22,СФО,Дом и быт,mobile,cancelled,11091,CUST-1481
+ORD-100965,2026-04-08,СЗФО,Спорт,web,completed,4754,CUST-1289
+ORD-100966,2026-06-08,ЦФО,Одежда,web,completed,3716,CUST-1564
+ORD-100967,2026-05-15,СФО,Дом и быт,mobile,pending,9169,CUST-1089
+ORD-100968,2026-06-11,СЗФО,Спорт,web,pending,4435,CUST-1321
+ORD-100969,2026-06-23,ЮФО,Одежда,mobile,pending,2313,CUST-1208
+ORD-100970,2026-06-11,ПФО,Спорт,mobile,completed,6094,CUST-1543
+ORD-100971,2026-05-16,СЗФО,Дом и быт,partner,completed,5183,CUST-1170
+ORD-100972,2026-04-09,УФО,Дом и быт,mobile,cancelled,7412,CUST-1582
+ORD-100973,2026-06-16,СФО,Дом и быт,mobile,completed,4270,CUST-1001
+ORD-100974,2026-06-26,ЦФО,Дом и быт,web,completed,5510,CUST-1553
+ORD-100975,2026-05-18,СЗФО,Книги,mobile,cancelled,4561,CUST-1542
+ORD-100976,2026-05-01,СФО,Электроника,partner,completed,19278,CUST-1012
+ORD-100977,2026-04-16,ПФО,Книги,partner,pending,3578,CUST-1473
+ORD-100978,2026-06-20,СФО,Одежда,partner,cancelled,3364,CUST-1148
+ORD-100979,2026-05-16,СЗФО,Электроника,mobile,completed,22788,CUST-1493
+ORD-100980,2026-04-05,СФО,Электроника,mobile,completed,23404,CUST-1317
+ORD-100981,2026-06-26,СЗФО,Спорт,web,completed,4203,CUST-1423
+ORD-100982,2026-05-25,СЗФО,Дом и быт,mobile,completed,10263,CUST-1474
+ORD-100983,2026-05-26,СФО,Дом и быт,web,cancelled,4385,CUST-1317
+ORD-100984,2026-05-27,ЮФО,Спорт,partner,cancelled,3264,CUST-1309
+ORD-100985,2026-06-27,СЗФО,Одежда,retail,completed,3024,CUST-1156
+ORD-100986,2026-06-07,ЮФО,Спорт,partner,cancelled,3885,CUST-1311
+ORD-100987,2026-06-11,ЮФО,Одежда,mobile,completed,5032,CUST-1060
+ORD-100988,2026-05-04,УФО,Книги,partner,cancelled,4331,CUST-1354
+ORD-100989,2026-04-15,СЗФО,Одежда,partner,completed,1404,CUST-1394
+ORD-100990,2026-05-02,ПФО,Дом и быт,web,completed,4106,CUST-1130
+ORD-100991,2026-05-22,СФО,Одежда,retail,pending,3668,CUST-1282
+ORD-100992,2026-05-01,СЗФО,Спорт,mobile,completed,1429,CUST-1424
+ORD-100993,2026-05-16,СФО,Спорт,web,completed,3101,CUST-1432
+ORD-100994,2026-04-17,УФО,Дом и быт,mobile,cancelled,2328,CUST-1446
+ORD-100995,2026-06-12,ЦФО,Книги,partner,pending,4457,CUST-1008
+ORD-100996,2026-05-24,СФО,Дом и быт,partner,completed,4431,CUST-1405
+ORD-100997,2026-04-26,ЦФО,Спорт,partner,completed,1012,CUST-1391
+ORD-100998,2026-05-27,ЮФО,Спорт,retail,cancelled,3037,CUST-1195
+ORD-100999,2026-04-26,СФО,Спорт,partner,completed,2370,CUST-1183
+ORD-101000,2026-04-08,СФО,Одежда,partner,completed,2384,CUST-1189
+ORD-101001,2026-04-04,СЗФО,Одежда,web,cancelled,2131,CUST-1407
+ORD-101002,2026-05-10,ЮФО,Книги,retail,completed,2744,CUST-1129
+ORD-101003,2026-04-10,УФО,Книги,partner,cancelled,1870,CUST-1207
+ORD-101004,2026-04-28,ЮФО,Электроника,web,pending,23326,CUST-1460
+ORD-101005,2026-06-03,ПФО,Спорт,partner,completed,3766,CUST-1599
+ORD-101006,2026-06-05,СФО,Электроника,retail,completed,27875,CUST-1060
+ORD-101007,2026-05-12,УФО,Одежда,partner,completed,2816,CUST-1222
+ORD-101008,2026-05-11,УФО,Книги,mobile,pending,4680,CUST-1236
+ORD-101009,2026-04-07,СЗФО,Спорт,mobile,completed,4167,CUST-1033
+ORD-101010,2026-06-19,ЦФО,Книги,retail,completed,1423,CUST-1410
+ORD-101011,2026-05-23,ЦФО,Одежда,web,pending,5227,CUST-1065
+ORD-101012,2026-06-05,ПФО,Спорт,retail,pending,1974,CUST-1408
+ORD-101013,2026-04-06,УФО,Электроника,web,pending,20054,CUST-1526
+ORD-101014,2026-06-05,ЮФО,Дом и быт,mobile,completed,5707,CUST-1411
+ORD-101015,2026-06-22,УФО,Спорт,web,completed,1737,CUST-1112
+ORD-101016,2026-04-04,ЦФО,Одежда,web,completed,2081,CUST-1573
+ORD-101017,2026-04-25,ЦФО,Книги,web,completed,2269,CUST-1218
+ORD-101018,2026-05-28,СЗФО,Электроника,web,cancelled,13761,CUST-1167
+ORD-101019,2026-06-17,СЗФО,Спорт,partner,completed,2577,CUST-1259
+ORD-101020,2026-05-19,СФО,Спорт,web,completed,4273,CUST-1244
+ORD-101021,2026-05-16,ПФО,Дом и быт,web,completed,4196,CUST-1393
+ORD-101022,2026-04-06,ЮФО,Электроника,partner,completed,22163,CUST-1595
+ORD-101023,2026-06-24,СФО,Дом и быт,mobile,pending,5806,CUST-1335
+ORD-101024,2026-04-14,ЮФО,Электроника,retail,pending,13699,CUST-1310
+ORD-101025,2026-05-24,УФО,Дом и быт,web,completed,8825,CUST-1200
+ORD-101026,2026-06-22,СЗФО,Дом и быт,partner,completed,3929,CUST-1477
+ORD-101027,2026-04-21,ЦФО,Электроника,retail,completed,6620,CUST-1027
+ORD-101028,2026-04-27,ЦФО,Дом и быт,retail,completed,9034,CUST-1313
+ORD-101029,2026-04-18,УФО,Одежда,partner,completed,3915,CUST-1163
+ORD-101030,2026-04-23,ЮФО,Электроника,web,pending,14551,CUST-1314
+ORD-101031,2026-06-17,ЦФО,Одежда,retail,cancelled,4483,CUST-1052
+ORD-101032,2026-04-27,ПФО,Одежда,mobile,completed,3014,CUST-1102
+ORD-101033,2026-06-11,УФО,Одежда,mobile,cancelled,2846,CUST-1421
+ORD-101034,2026-06-02,СФО,Электроника,retail,completed,18493,CUST-1057
+ORD-101035,2026-05-11,ЦФО,Одежда,partner,completed,4812,CUST-1104
+ORD-101036,2026-06-09,ЦФО,Книги,web,cancelled,5221,CUST-1363
+ORD-101037,2026-06-07,ЮФО,Спорт,web,pending,3656,CUST-1000
+ORD-101038,2026-05-28,СФО,Книги,mobile,completed,3862,CUST-1532
+ORD-101039,2026-05-12,ЮФО,Спорт,partner,completed,4203,CUST-1368
+ORD-101040,2026-06-07,СЗФО,Одежда,web,pending,3468,CUST-1077
+ORD-101041,2026-06-01,ПФО,Спорт,partner,completed,4890,CUST-1087
+ORD-101042,2026-06-05,УФО,Электроника,web,completed,27061,CUST-1297
+ORD-101043,2026-05-11,СЗФО,Дом и быт,retail,cancelled,9742,CUST-1270
+ORD-101044,2026-06-12,СФО,Книги,partner,completed,2115,CUST-1152
+ORD-101045,2026-06-09,ЮФО,Одежда,mobile,cancelled,2279,CUST-1303
+ORD-101046,2026-05-03,ПФО,Дом и быт,mobile,cancelled,5403,CUST-1593
+ORD-101047,2026-04-27,СФО,Спорт,mobile,pending,2462,CUST-1258
+ORD-101048,2026-06-13,СЗФО,Книги,web,pending,2510,CUST-1550
+ORD-101049,2026-05-17,ЮФО,Одежда,mobile,completed,1677,CUST-1321
+ORD-101050,2026-04-09,ЮФО,Электроника,mobile,completed,19712,CUST-1128
+ORD-101051,2026-05-16,ЦФО,Спорт,partner,cancelled,3875,CUST-1229
+ORD-101052,2026-06-26,СЗФО,Дом и быт,web,pending,5874,CUST-1512
+ORD-101053,2026-06-09,СЗФО,Одежда,web,pending,4949,CUST-1243
+ORD-101054,2026-05-01,УФО,Электроника,web,completed,10066,CUST-1095
+ORD-101055,2026-06-15,ЦФО,Одежда,partner,completed,4190,CUST-1420
+ORD-101056,2026-06-02,ЦФО,Одежда,mobile,pending,2122,CUST-1197
+ORD-101057,2026-05-06,СФО,Электроника,retail,completed,26015,CUST-1454
+ORD-101058,2026-06-23,ЮФО,Электроника,retail,completed,23975,CUST-1074
+ORD-101059,2026-04-22,ЦФО,Электроника,retail,cancelled,22749,CUST-1170
+ORD-101060,2026-04-26,СФО,Спорт,web,pending,3360,CUST-1571
+ORD-101061,2026-05-21,ПФО,Книги,retail,completed,4266,CUST-1176
+ORD-101062,2026-04-24,ЦФО,Дом и быт,partner,completed,6513,CUST-1424
+ORD-101063,2026-05-01,УФО,Дом и быт,web,completed,10443,CUST-1172
+ORD-101064,2026-05-04,УФО,Электроника,web,completed,20073,CUST-1122
+ORD-101065,2026-04-17,ЦФО,Спорт,mobile,cancelled,2781,CUST-1229
+ORD-101066,2026-04-04,ПФО,Спорт,partner,pending,3938,CUST-1012
+ORD-101067,2026-04-28,СФО,Книги,mobile,pending,4460,CUST-1080
+ORD-101068,2026-05-09,ЦФО,Спорт,partner,completed,3259,CUST-1190
+ORD-101069,2026-04-27,ЮФО,Электроника,web,completed,10582,CUST-1305
+ORD-101070,2026-04-16,УФО,Дом и быт,web,completed,4649,CUST-1585
+ORD-101071,2026-06-05,СФО,Книги,partner,pending,2584,CUST-1371
+ORD-101072,2026-04-07,СФО,Спорт,retail,completed,2711,CUST-1450
+ORD-101073,2026-06-23,ЦФО,Дом и быт,mobile,completed,8961,CUST-1010
+ORD-101074,2026-04-28,ЮФО,Одежда,web,pending,3870,CUST-1200
+ORD-101075,2026-05-28,ПФО,Книги,retail,completed,2823,CUST-1417
+ORD-101076,2026-06-21,СЗФО,Одежда,mobile,completed,2069,CUST-1215
+ORD-101077,2026-06-10,УФО,Дом и быт,mobile,completed,9394,CUST-1058
+ORD-101078,2026-06-25,УФО,Одежда,partner,completed,4836,CUST-1045
+ORD-101079,2026-04-16,УФО,Книги,partner,cancelled,4905,CUST-1250
+ORD-101080,2026-04-14,ПФО,Спорт,mobile,pending,3488,CUST-1588
+ORD-101081,2026-05-10,СЗФО,Электроника,web,completed,14956,CUST-1489
+ORD-101082,2026-06-19,ЦФО,Спорт,retail,completed,2831,CUST-1555
+ORD-101083,2026-04-02,СЗФО,Спорт,partner,completed,3942,CUST-1175
+ORD-101084,2026-05-18,ЮФО,Одежда,retail,completed,5182,CUST-1318
+ORD-101085,2026-04-23,ПФО,Спорт,retail,pending,3193,CUST-1520
+ORD-101086,2026-06-12,ЦФО,Спорт,retail,completed,4982,CUST-1530
+ORD-101087,2026-05-13,ПФО,Электроника,mobile,completed,6090,CUST-1309
+ORD-101088,2026-05-28,ПФО,Одежда,mobile,completed,5564,CUST-1415
+ORD-101089,2026-05-02,ПФО,Электроника,partner,pending,21343,CUST-1234
+ORD-101090,2026-06-09,ПФО,Дом и быт,mobile,completed,7424,CUST-1106
+ORD-101091,2026-04-22,УФО,Электроника,partner,pending,18219,CUST-1120
+ORD-101092,2026-05-12,СФО,Электроника,retail,completed,12540,CUST-1205
+ORD-101093,2026-06-21,СФО,Дом и быт,partner,completed,12165,CUST-1401
+ORD-101094,2026-05-09,УФО,Книги,partner,pending,5176,CUST-1118
+ORD-101095,2026-05-01,ЮФО,Одежда,web,cancelled,3766,CUST-1466
+ORD-101096,2026-05-27,ЦФО,Одежда,mobile,cancelled,4886,CUST-1037
+ORD-101097,2026-05-05,СЗФО,Дом и быт,web,cancelled,8132,CUST-1461
+ORD-101098,2026-04-06,ЦФО,Электроника,partner,completed,13210,CUST-1409
+ORD-101099,2026-05-14,СФО,Книги,retail,pending,1896,CUST-1078
+ORD-101100,2026-05-08,ЮФО,Одежда,web,completed,4878,CUST-1497
+ORD-101101,2026-06-28,ЮФО,Книги,partner,completed,4091,CUST-1245
+ORD-101102,2026-06-18,СФО,Одежда,retail,pending,1584,CUST-1262
+ORD-101103,2026-04-23,ЦФО,Одежда,web,completed,2449,CUST-1103
+ORD-101104,2026-06-16,УФО,Электроника,mobile,completed,8081,CUST-1031
+ORD-101105,2026-05-08,ЮФО,Книги,partner,completed,2006,CUST-1060
+ORD-101106,2026-04-14,СЗФО,Одежда,partner,completed,4307,CUST-1509
+ORD-101107,2026-05-12,ЦФО,Дом и быт,web,pending,6602,CUST-1261
+ORD-101108,2026-05-13,ПФО,Спорт,mobile,pending,2504,CUST-1539
+ORD-101109,2026-06-10,ЦФО,Книги,partner,completed,1754,CUST-1564
+ORD-101110,2026-04-15,ЦФО,Спорт,web,cancelled,4508,CUST-1507
+ORD-101111,2026-06-01,ЮФО,Дом и быт,partner,completed,10039,CUST-1581
+ORD-101112,2026-04-04,ЦФО,Спорт,mobile,cancelled,4393,CUST-1385
+ORD-101113,2026-05-24,ЦФО,Спорт,mobile,completed,3088,CUST-1475
+ORD-101114,2026-05-28,ПФО,Спорт,retail,pending,1875,CUST-1182
+ORD-101115,2026-06-05,УФО,Электроника,partner,completed,17095,CUST-1055
+ORD-101116,2026-06-06,СФО,Книги,partner,completed,4983,CUST-1358
+ORD-101117,2026-04-03,ПФО,Одежда,web,completed,3120,CUST-1076
+ORD-101118,2026-04-08,СЗФО,Спорт,retail,completed,4635,CUST-1529
+ORD-101119,2026-04-03,ПФО,Дом и быт,retail,pending,8609,CUST-1439
+ORD-101120,2026-04-18,ЦФО,Одежда,mobile,completed,1755,CUST-1300
+ORD-101121,2026-05-19,ЦФО,Электроника,mobile,pending,23936,CUST-1116
+ORD-101122,2026-06-07,ЮФО,Дом и быт,retail,cancelled,9101,CUST-1486
+ORD-101123,2026-04-09,ЦФО,Книги,retail,completed,4147,CUST-1002
+ORD-101124,2026-06-09,СФО,Книги,partner,pending,5322,CUST-1104
+ORD-101125,2026-05-07,ЦФО,Спорт,mobile,completed,4281,CUST-1280
+ORD-101126,2026-04-22,ЮФО,Книги,partner,cancelled,3263,CUST-1447
+ORD-101127,2026-04-28,СФО,Дом и быт,web,pending,7178,CUST-1297
+ORD-101128,2026-04-21,ЮФО,Дом и быт,mobile,pending,3496,CUST-1479
+ORD-101129,2026-04-15,СЗФО,Спорт,partner,pending,2398,CUST-1188
+ORD-101130,2026-06-26,ЮФО,Спорт,retail,completed,1549,CUST-1328
+ORD-101131,2026-04-16,УФО,Одежда,retail,completed,1040,CUST-1578
+ORD-101132,2026-04-26,ЮФО,Книги,partner,cancelled,3191,CUST-1060
+ORD-101133,2026-05-12,ЮФО,Дом и быт,partner,completed,9601,CUST-1272
+ORD-101134,2026-05-08,ПФО,Одежда,mobile,completed,1441,CUST-1167
+ORD-101135,2026-06-21,УФО,Одежда,retail,pending,5910,CUST-1137
+ORD-101136,2026-06-24,ПФО,Спорт,partner,completed,2910,CUST-1302
+ORD-101137,2026-04-09,ПФО,Книги,retail,completed,3055,CUST-1241
+ORD-101138,2026-04-09,СЗФО,Спорт,partner,completed,1905,CUST-1397
+ORD-101139,2026-06-21,ПФО,Электроника,mobile,completed,13875,CUST-1406
+ORD-101140,2026-04-12,ЦФО,Книги,web,completed,4919,CUST-1251
+ORD-101141,2026-06-20,ЦФО,Электроника,retail,completed,29521,CUST-1122
+ORD-101142,2026-04-15,СЗФО,Дом и быт,web,completed,7358,CUST-1269
+ORD-101143,2026-04-19,ЮФО,Одежда,mobile,cancelled,1652,CUST-1554
+ORD-101144,2026-05-24,СЗФО,Спорт,mobile,cancelled,3166,CUST-1447
+ORD-101145,2026-06-03,ЮФО,Дом и быт,partner,completed,8552,CUST-1427
+ORD-101146,2026-06-26,СФО,Дом и быт,partner,completed,11950,CUST-1185
+ORD-101147,2026-05-19,ПФО,Спорт,partner,pending,5131,CUST-1251
+ORD-101148,2026-04-16,СЗФО,Книги,web,completed,1277,CUST-1221
+ORD-101149,2026-05-10,СЗФО,Электроника,retail,pending,16466,CUST-1058
+ORD-101150,2026-05-08,ЦФО,Дом и быт,web,completed,9488,CUST-1107
+ORD-101151,2026-04-28,ПФО,Дом и быт,partner,pending,4004,CUST-1250
+ORD-101152,2026-05-06,УФО,Книги,partner,completed,4407,CUST-1065
+ORD-101153,2026-04-08,ЦФО,Дом и быт,partner,pending,3265,CUST-1221
+ORD-101154,2026-04-08,СЗФО,Одежда,retail,cancelled,2750,CUST-1177
+ORD-101155,2026-06-23,ЮФО,Дом и быт,mobile,completed,4303,CUST-1242
+ORD-101156,2026-05-01,УФО,Дом и быт,retail,pending,4478,CUST-1495
+ORD-101157,2026-04-26,ЮФО,Дом и быт,web,completed,7242,CUST-1412
+ORD-101158,2026-05-12,ЦФО,Одежда,partner,completed,3312,CUST-1497
+ORD-101159,2026-06-23,ПФО,Одежда,partner,completed,1309,CUST-1205
+ORD-101160,2026-04-28,СЗФО,Электроника,web,completed,10409,CUST-1278
+ORD-101161,2026-05-11,ЦФО,Спорт,web,cancelled,2418,CUST-1280
+ORD-101162,2026-05-13,СЗФО,Одежда,partner,pending,2380,CUST-1541
+ORD-101163,2026-06-26,УФО,Книги,web,completed,3339,CUST-1178
+ORD-101164,2026-04-26,ЦФО,Дом и быт,retail,pending,4544,CUST-1086
+ORD-101165,2026-06-16,СЗФО,Одежда,web,completed,2430,CUST-1423
+ORD-101166,2026-06-28,ЦФО,Дом и быт,partner,completed,10121,CUST-1548
+ORD-101167,2026-05-06,СФО,Спорт,partner,completed,1166,CUST-1113
+ORD-101168,2026-04-05,УФО,Спорт,web,completed,4899,CUST-1134
+ORD-101169,2026-06-11,ЮФО,Одежда,partner,completed,1801,CUST-1129
+ORD-101170,2026-06-15,ЦФО,Электроника,partner,pending,13970,CUST-1264
+ORD-101171,2026-05-07,ЦФО,Дом и быт,retail,pending,5028,CUST-1555
+ORD-101172,2026-04-06,УФО,Спорт,partner,cancelled,2099,CUST-1066
+ORD-101173,2026-05-24,ПФО,Одежда,retail,pending,4637,CUST-1418
+ORD-101174,2026-04-28,ЦФО,Спорт,partner,completed,3859,CUST-1124
+ORD-101175,2026-05-25,ЦФО,Одежда,mobile,pending,3608,CUST-1026
+ORD-101176,2026-06-22,ПФО,Дом и быт,retail,completed,9960,CUST-1523
+ORD-101177,2026-04-22,СФО,Одежда,partner,cancelled,1240,CUST-1341
+ORD-101178,2026-04-01,СФО,Электроника,mobile,pending,18209,CUST-1440
+ORD-101179,2026-06-11,СФО,Книги,web,pending,5291,CUST-1582
+ORD-101180,2026-04-02,УФО,Спорт,mobile,cancelled,1780,CUST-1549
+ORD-101181,2026-06-06,ЮФО,Дом и быт,retail,pending,12001,CUST-1002
+ORD-101182,2026-04-24,СФО,Дом и быт,mobile,pending,4322,CUST-1418
+ORD-101183,2026-06-24,ЦФО,Дом и быт,partner,completed,2998,CUST-1136
+ORD-101184,2026-06-13,ЦФО,Книги,mobile,completed,3503,CUST-1585
+ORD-101185,2026-05-09,ЮФО,Дом и быт,partner,cancelled,9228,CUST-1288
+ORD-101186,2026-06-24,УФО,Электроника,mobile,pending,26713,CUST-1462
+ORD-101187,2026-06-20,ЦФО,Дом и быт,mobile,pending,5583,CUST-1347
+ORD-101188,2026-04-24,ЮФО,Книги,mobile,cancelled,4472,CUST-1554
+ORD-101189,2026-06-16,ЮФО,Одежда,partner,pending,4169,CUST-1232
+ORD-101190,2026-05-14,СЗФО,Книги,retail,completed,5260,CUST-1079
+ORD-101191,2026-04-19,СФО,Книги,partner,completed,3249,CUST-1224
+ORD-101192,2026-06-01,ПФО,Спорт,web,completed,5452,CUST-1315
+ORD-101193,2026-06-16,ПФО,Одежда,partner,completed,3946,CUST-1491
+ORD-101194,2026-06-05,ЮФО,Спорт,mobile,completed,2942,CUST-1383
+ORD-101195,2026-05-20,СЗФО,Дом и быт,partner,completed,8661,CUST-1200
+ORD-101196,2026-05-24,СЗФО,Одежда,partner,completed,3146,CUST-1511
+ORD-101197,2026-04-16,УФО,Электроника,mobile,completed,9787,CUST-1445
+ORD-101198,2026-05-14,ЮФО,Дом и быт,retail,completed,3656,CUST-1180
+ORD-101199,2026-05-12,УФО,Спорт,retail,completed,3258,CUST-1233
+ORD-101200,2026-04-26,ПФО,Дом и быт,web,completed,5673,CUST-1061

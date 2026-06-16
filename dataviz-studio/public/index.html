@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataViz Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- ECharts: из локальной копии vendor/echarts.min.js, иначе с CDN (нужен интернет) -->
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      s.src = 'vendor/echarts.min.js';
+      s.onerror = function () {
+        var c = document.createElement('script');
+        c.src = 'https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js';
+        c.onerror = function () { window.__NO_ECHARTS__ = true; };
+        document.head.appendChild(c);
+      };
+      document.head.appendChild(s);
+    })();
+  </script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">DataViz <span>Studio</span></div>
+    <nav>
+      <a data-route="datasets" class="nav-item active">Наборы данных</a>
+      <a data-route="dashboards" class="nav-item">Дашборды</a>
+    </nav>
+    <div class="sidebar-foot">ВКР · демонстрационная версия</div>
+  </aside>
+
+  <main class="content">
+    <div id="view"></div>
+  </main>
+
+  <!-- Модальное окно конструктора виджета -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">Конструктор виджета</h3>
+        <button id="modal-close" class="btn-icon">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
